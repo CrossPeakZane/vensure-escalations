@@ -2404,10 +2404,10 @@
     },
     {
       "id": "10",
-      "slug": "2027-renewal-open-enrollment-setup",
-      "title": "2027 renewal and open enrollment: no named Vensure owner, ancillary contract sent the day it was due",
+      "slug": "2027-open-enrollment-not-driven-by-vensure",
+      "title": "2027 open enrollment: Vensure is not driving it, so CrossPeak is; ancillary contract sent the day it was due with no discussion",
       "state": "open",
-      "status": "Open: Trustmark's 2027 medical documents were executed 12/4, but as of 12/10 no open-enrollment dates are confirmed in writing. Vensure did not name an owner while CrossPeak asked daily on 12/7 and 12/8, and sent the 2027 ancillary contract on 12/10 with a same-day signature deadline and no prior review. Trustmark requires all January 1 enrollments online by 12/31.",
+      "status": "Open: as the PEO running benefits administration, Vensure should be driving the 2027 renewal and open enrollment. Instead CrossPeak has driven every step: it secured the Trustmark renewal through its own broker, set the open-enrollment target, chased Vensure daily for an owner and dates, and pulled out each prerequisite. On 12/10 Vensure sent the 2027 ancillary contract on the day it was due, with no prior discussion and no information on rates, plan changes or effective dates. As of 12/10 no open-enrollment dates are confirmed, Trustmark requires every January 1 enrollment online by 12/31, and CrossPeak has asked to meet Vensure's CEO about how this has been handled.",
       "category": "Benefits & Open Enrollment",
       "account": "CROSSPEAK SOLUTIONS — 45248",
       "opened": "2026-12-01",
@@ -2434,21 +2434,22 @@
           "issueRole": "Raised the escalation on behalf of CrossPeak"
         }
       ],
-      "summary": "After the Master Plan decline (#09), CrossPeak and its broker renewed Trustmark for January 1, 2027 and told Vensure on 12/1, with an open-enrollment target of Dec 7 to 11. Vensure's platform runs open enrollment, so its benefits team must build the plans and the 50% employer contribution. The executed documents reached Vensure on 12/4. On 12/7 and 12/8 CrossPeak asked repeatedly for one named owner and for open-enrollment dates. Vensure said turnaround is five business days during peak January renewals, that no representative had been assigned, and that the build was waiting on the medical contract (sent by the broker 12/8) and a new Benefit Administration Services Addendum (first requested 12/8, signed 12/9). CrossPeak asked for the ancillary renewal details on 12/9. Vensure sent the ancillary contract at 10:03 AM on 12/10 as due that day, and CrossPeak signed it within about 90 minutes without the walkthrough it had asked for.",
+      "summary": "A PEO that administers a client's benefits is expected to run the renewal and open enrollment: confirm the plans, set the timeline, name an owner, review the contracts with the client in advance and launch enrollment. For 2027 Vensure has done none of these on its own initiative. After the Master Plan decline (#09), CrossPeak and its broker renewed Trustmark for January 1, 2027 and told Vensure on 12/1, with an open-enrollment target of Dec 7 to 11. The executed documents reached Vensure on 12/4. On 12/7 and 12/8 CrossPeak asked repeatedly for one named owner and for open-enrollment dates; Vensure answered that turnaround is five business days during peak January renewals and that no representative had been assigned. The prerequisites (the medical Benefit Election Contract and a new Benefit Administration Services Addendum) surfaced one at a time on 12/8, only after CrossPeak pressed. CrossPeak asked for the ancillary renewal details on 12/9. Vensure's first and only communication about the 2027 ancillary renewal was the contract itself, sent at 10:03 AM on 12/10 with 'I do need your signature today': no pre-discussion, no summary and no walkthrough. CrossPeak signed it within about 90 minutes to protect its employees' January 1 coverage, and the same morning asked Vensure to schedule a meeting with its CEO.",
       "impact": [
+        "CrossPeak has had to drive the entire 2027 renewal and open enrollment itself: sourcing the medical renewal, setting dates, chasing ownership and surfacing prerequisites. That is the work CrossPeak pays a PEO to do.",
+        "The 2027 ancillary contract had to be signed under a same-day deadline with no prior discussion and no information on rates, plan changes or effective dates, though CrossPeak had asked for exactly that on 12/9.",
         "The Dec 7 to 11 open-enrollment target was missed. Under Trustmark's rules, changes after 12/9 miss the January invoice and every January 1 enrollment must be completed by 12/31.",
         "Vensure answered 'not yet assigned' on 12/7 and twice on 12/8 when asked who owned the renewal.",
-        "Prerequisites surfaced one at a time (the medical contract, then the addendum, both on 12/8), four days after the executed documents arrived.",
-        "The 2027 ancillary contract had to be signed under a same-day deadline with no summary of rates, plan changes or effective dates, though CrossPeak had asked for exactly that on 12/9."
+        "Prerequisites surfaced one at a time on 12/8, four days after the executed documents arrived, and only after CrossPeak asked."
       ],
       "asks": [
-        "Confirm in writing the one Vensure owner of the 2027 renewal and open enrollment.",
+        "A meeting with Vensure's CEO about how the 2027 renewal and open enrollment have been handled, and the year's other open issues (asked 12/10; see Requests to meet Vensure's CEO).",
+        "Confirm in writing the one Vensure owner who will drive the 2027 renewal and open enrollment to completion.",
         "Open-enrollment window dates, with every enrollment completed well before Trustmark's 12/31 cutoff.",
         "Both plans and the 50% employer contribution configured, with payroll deductions confirmed.",
         "Coverage effective 1/1 for the 12/1 new hire (M.G.).",
         "A written summary of the signed 2027 ancillary renewal: rates, plan changes and effective dates.",
-        "The cost of offering HSA and FSA options, and whether employers typically match FSA contributions (asked 12/10).",
-        "A meeting with Vensure's CEO (see Requests to Vensure's CEO)."
+        "The cost of offering HSA and FSA options, and whether employers typically match FSA contributions (asked 12/10)."
       ],
       "references": [
         "Email thread: \"Renewal Information for tomorrow\", 11/9 to 12/10/2026 (Vensure, CrossPeak and UNIQ).",

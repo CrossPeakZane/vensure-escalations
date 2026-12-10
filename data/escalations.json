@@ -8,7 +8,7 @@
       "category": "Benefits & Open Enrollment",
       "account": "CROSSPEAK SOLUTIONS — 45248",
       "opened": "2026-06-12",
-      "updated": "2026-10-16",
+      "updated": "2026-12-10",
       "players": [
         {
           "id": "jadiel-aponte",
@@ -385,6 +385,14 @@
           "role": "Client Growth Consultant, Vensure",
           "party": "vensure",
           "text": "Reports that CrossPeak was declined from the Vensure Master Plan, the 1/1/2027 route committed to on 9/9. Tracked as escalation #09."
+        },
+        {
+          "date": "2026-12-10",
+          "time": "10:03 AM ET",
+          "actor": "Nate Schoenbrun",
+          "role": "Growth Business Consultant, Vensure",
+          "party": "vensure",
+          "text": "Sends the 2027 ancillary Benefit Election Contract for signature on the January 1 cycle. CrossPeak signs it the same morning, so the single January 1 cycle holds for 2027. See #10."
         }
       ],
       "asks": [
@@ -992,7 +1000,7 @@
       "slug": "401k-slavic-breakdown",
       "title": "401(k) after the migration — statements, loan repayments and eligibility notices",
       "state": "open",
-      "status": "Open — the original statement and loan-repayment issues are resolved; Vensure’s Retirement team is checking whether eligibility notices are going out (inquiry opened 9/30 by Brittany Taylor)",
+      "status": "Open: the October-eligible new hire enrolled (10/26), but Vensure's Retirement team has still not confirmed whether eligibility notices are being sent (asked 9/30).",
       "kudos": {
         "title": "Original issue resolved — thank you to the team",
         "heroIds": [],
@@ -1001,7 +1009,7 @@
       "category": "Benefits / 401(k)",
       "account": "CROSSPEAK SOLUTIONS — 45248",
       "opened": "2026-04-22",
-      "updated": "2026-10-01",
+      "updated": "2026-10-26",
       "players": [
         {
           "id": "bracken-el-bakri",
@@ -1127,11 +1135,19 @@
           "role": "Service Operations Supervisor, Vensure",
           "party": "vensure",
           "text": "“I am waiting for our retirement team to confirm or deny it was sent and find out the workflow process for future enrollments.”"
+        },
+        {
+          "date": "2026-10-26",
+          "time": "11:21 AM ET",
+          "actor": "Brittany Taylor",
+          "role": "Service Operations Supervisor, Vensure",
+          "party": "vensure",
+          "text": "Sends a change report showing the October-eligible new hire (H.R.) and T.M. are now enrolled in the 401(k)."
         }
       ],
       "asks": [
         "Vensure Retirement team: confirm whether eligibility notices are being sent, and share the workflow for future enrollments (inquiry opened 9/30).",
-        "Confirm the October-eligible new hire (H.R.) receives his eligibility notice and can enroll."
+        "DONE 10/26 — the October-eligible new hire (H.R.) is enrolled in the 401(k)."
       ],
       "references": [
         "Slack DM (Zane ↔ affected employee, 4/22/2026): could not access 401(k) since moving to Vensure; no statement of posts; deductions not taken for many pay periods.",
@@ -1156,7 +1172,7 @@
       "category": "Account Management",
       "account": "CROSSPEAK SOLUTIONS — 45248",
       "opened": "2026-05-11",
-      "updated": "2026-10-01",
+      "updated": "2026-12-10",
       "players": [
         {
           "id": "brie-dixon",
@@ -1201,6 +1217,14 @@
       ],
       "timeline": [
         {
+          "date": "2026-04-13",
+          "time": "",
+          "actor": "Vensure",
+          "role": "Service Operations reorg",
+          "party": "vensure",
+          "text": "Reorg merges Client Relations and Payroll into 'Service Operations'; CrossPeak's payroll contact changes with no advance notice (precipitating the 4/15 late payroll)."
+        },
+        {
           "date": "2026-05-08",
           "time": "",
           "actor": "Zane Perry",
@@ -1225,12 +1249,12 @@
           "text": "Introduced as a brand-new 'Client Growth Consultant' — a new face months into the engagement."
         },
         {
-          "date": "2026-04-13",
+          "date": "2026-06-16",
           "time": "",
-          "actor": "Vensure",
-          "role": "Service Operations reorg",
+          "actor": "Brittany Shively",
+          "role": "AVP Service Operations, Vensure",
           "party": "vensure",
-          "text": "Reorg merges Client Relations and Payroll into 'Service Operations'; CrossPeak's payroll contact changes with no advance notice (precipitating the 4/15 late payroll)."
+          "text": "Apologizes to CrossPeak directly for how the open-states progress call was handled; the tax lead (Misty Ramsey) acknowledged she had not been prepared for that call."
         },
         {
           "date": "2026-06-17",
@@ -1239,14 +1263,6 @@
           "role": "Partner, CrossPeak",
           "party": "crosspeak",
           "text": "Confirms via LinkedIn that the onboarding business consultant (Brie Dixon) has left Vensure for a competitor — the latest example of contact instability."
-        },
-        {
-          "date": "2026-06-16",
-          "time": "",
-          "actor": "Brittany Shively",
-          "role": "AVP Service Operations, Vensure",
-          "party": "vensure",
-          "text": "Apologizes to CrossPeak directly for how the open-states progress call was handled; the tax lead (Misty Ramsey) acknowledged she had not been prepared for that call."
         },
         {
           "date": "2026-06-17",
@@ -1271,6 +1287,30 @@
           "role": "Head of Delivery, Vensure",
           "party": "vensure",
           "text": "After Vensure confirms no cadence calls had ever been set up on the account, commits to set up two or three walkthrough calls of the hire and termination process, and gives CrossPeak a direct line to him."
+        },
+        {
+          "date": "2026-10-27",
+          "time": "12:26 PM ET",
+          "actor": "Brittany Taylor",
+          "role": "Service Operations Supervisor, Vensure",
+          "party": "vensure",
+          "text": "Asks for an alternate CrossPeak contact for urgent year-end matters and verbal authorizations."
+        },
+        {
+          "date": "2026-11-06",
+          "time": "2:09 PM ET",
+          "actor": "Zane Perry",
+          "role": "Managing Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Names N.C. as CrossPeak's alternate contact for all health insurance matters."
+        },
+        {
+          "date": "2026-12-01",
+          "time": "8:01 AM ET",
+          "actor": "Linda Smith",
+          "role": "AVP, Client Human Resources, Vensure",
+          "party": "vensure",
+          "text": "Sends written notice that LaShonda Mayes is CrossPeak's new HR Business Partner; payroll and Service Operations contacts are unchanged."
         }
       ],
       "asks": [
@@ -1433,11 +1473,11 @@
       "id": "08",
       "slug": "terminated-employees-billed-trustmark-2026",
       "title": "Medical plan hires and terminations not reaching the carrier — working together toward closure",
-      "status": "Working toward closure — Trustmark approved honoring the actual termination dates (9/30), which should credit back nearly all of the overpayment; the broker now has access to Vensure’s system (9/29); Vensure set up the new hire’s refund; and Vensure’s Head of Delivery is setting up process walkthroughs. Remaining: Trustmark’s written credit confirmation, the new hire’s refund and enrollment, and the walkthroughs.",
+      "status": "Working toward closure — Vensure now sends the broker a change report every payroll (since 10/19). A second 2026 hire (O.S., hired 6/15) was found unenrolled on 10/19 because only two hires had been re-checked after the September finding; Trustmark required a late-enrollment form, submitted 10/26. Remaining: confirmation O.S. is enrolled (and any refund), Trustmark's written credit, the costs of the missed enrollment, and the hire and termination walkthroughs.",
       "category": "Benefits & Offboarding",
       "account": "CROSSPEAK SOLUTIONS — 45248",
       "opened": "2026-09-24",
-      "updated": "2026-10-01",
+      "updated": "2026-12-10",
       "players": [
         {
           "id": "brittany-shively",
@@ -1972,13 +2012,114 @@
           "role": "Managing Partner, CrossPeak",
           "party": "crosspeak",
           "text": "Asks the broker to release the refund: H.R. paid for coverage he never had, so it should not wait on the carrier or be tied to the missed terminations. Asks for confirmation that H.R. is now fully enrolled."
+        },
+        {
+          "date": "2026-10-19",
+          "time": "10:21 AM ET",
+          "actor": "Brittany Taylor",
+          "role": "Service Operations Supervisor, Vensure",
+          "party": "vensure",
+          "text": "Sends the broker the first per-payroll employee change report and commits to sending one for each payroll."
+        },
+        {
+          "date": "2026-10-19",
+          "time": "12:24 PM ET",
+          "actor": "Zane Perry",
+          "role": "Managing Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Asks whether every 2026 hire was re-checked after the H.R. finding; a June hire (O.S.) is asking for her insurance card."
+        },
+        {
+          "date": "2026-10-19",
+          "time": "12:41 PM ET",
+          "actor": "Brittany Taylor",
+          "role": "Service Operations Supervisor, Vensure",
+          "party": "vensure",
+          "text": "Says she is reviewing enrollments; after the September finding she had checked only H.R. and T.M."
+        },
+        {
+          "date": "2026-10-19",
+          "time": "12:43 PM ET",
+          "actor": "Zane Perry",
+          "role": "Managing Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Asks Vensure to check every employee and says any added costs from the miss will be Vensure's."
+        },
+        {
+          "date": "2026-10-19",
+          "time": "2:05 PM ET",
+          "actor": "Nick Boeschen",
+          "role": "President & CEO, UNIQ Benefit Solutions (broker)",
+          "party": "other",
+          "text": "Says no one confirmed whether anyone besides H.R. was missing from the list he sent in September, and that H.R.'s gap was raised by CrossPeak, not Vensure.",
+          "partyLabel": "Broker"
+        },
+        {
+          "date": "2026-10-19",
+          "time": "2:28 PM ET",
+          "actor": "Zane Perry",
+          "role": "Managing Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Asks Vensure to send O.S.'s elections to the broker and asks Richard Heckner and Brittany Shively to make sure CrossPeak is compensated for any fees from the missed enrollment."
+        },
+        {
+          "date": "2026-10-20",
+          "time": "9:34 AM ET",
+          "actor": "Nick Boeschen",
+          "role": "President & CEO, UNIQ Benefit Solutions (broker)",
+          "party": "other",
+          "text": "Finds everything matches Trustmark except O.S., hired 6/15, who is not enrolled.",
+          "partyLabel": "Broker"
+        },
+        {
+          "date": "2026-10-21",
+          "time": "11:39 PM ET",
+          "actor": "Zane Perry",
+          "role": "Managing Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Asks why O.S. was sent a fresh form four months after hire asking for the elections she gave Vensure in June."
+        },
+        {
+          "date": "2026-10-22",
+          "time": "9:14 AM ET",
+          "actor": "Nick Boeschen",
+          "role": "President & CEO, UNIQ Benefit Solutions (broker)",
+          "party": "other",
+          "text": "Trustmark requires its own enrollment form because O.S.'s information 'was not submitted in a timely manner when she was first eligible.' Earlier in October Trustmark approved H.R.'s enrollment as a one-time exception.",
+          "partyLabel": "Broker"
+        },
+        {
+          "date": "2026-10-26",
+          "time": "2:28 PM ET",
+          "actor": "N.C.",
+          "role": "Operations, CrossPeak",
+          "party": "crosspeak",
+          "text": "Sends the broker O.S.'s completed Trustmark eligibility statement."
+        },
+        {
+          "date": "2026-10-29",
+          "time": "10:10 AM ET",
+          "actor": "Brittany Taylor",
+          "role": "Service Operations Supervisor, Vensure",
+          "party": "vensure",
+          "text": "Tells the broker there are no benefit changes for the 10/30 payroll; the per-payroll routine is running."
+        },
+        {
+          "date": "2026-12-03",
+          "time": "8:17 AM ET",
+          "actor": "Brittany Taylor",
+          "role": "Service Operations Supervisor, Vensure",
+          "party": "vensure",
+          "text": "Sends the broker the 12/1 new hire's elections the morning after he asked."
         }
       ],
       "asks": [
+        "Vensure and UNIQ: confirm O.S. is enrolled with Trustmark and refund any premiums deducted while she was not covered.",
+        "Vensure: cover any costs from the missed O.S. enrollment (asked 10/19; no reply).",
         "Trustmark: confirm in writing the credit amount and how it will be applied to CrossPeak’s account (asked 9/30).",
-        "UNIQ: confirm H.R. is fully enrolled with Trustmark; Vensure then releases his refund (about $687, already set up).",
+        "DONE 10/22 — Trustmark approved H.R.'s enrollment as a one-time exception.",
         "Vensure: hold the two or three end-to-end walkthroughs of the hire and termination process committed on 9/29, with the broker included.",
-        "Vensure and UNIQ: agree a simple routine so every future hire and termination reaches Trustmark, including its Manage My Group or EDI requirement from 11/1/2026.",
+        "DONE 10/19 — Vensure now sends the broker an employee change report every payroll.",
         "Vensure: confirm the credit addendum discussed on 9/29, if still needed, once Trustmark’s credit is final.",
         "DONE 9/29 — Vensure set up the broker’s access to its system.",
         "DONE 9/30 — Trustmark approved the actual termination dates."
@@ -2089,12 +2230,12 @@
       "id": "09",
       "slug": "jan-1-2027-master-plan-declined",
       "title": "January 1, 2027 Master Plan: committed in September, declined in October",
-      "state": "open",
-      "status": "Open: on 10/15 Vensure said CrossPeak was declined from the Master Plan it had committed to for 1/1/2027. CrossPeak has asked for everything that was submitted, the reason for the decline, and a meeting with Vensure's CEO.",
+      "state": "closed",
+      "status": "Closed — CrossPeak secured January 1, 2027 medical coverage through its broker's Trustmark renewal (signed 12/1). Vensure gave the decline reason on 10/19; its promised open-market quotes did not arrive, and the ICHRA option it offered was declined on cost. The request to meet Vensure's CEO is still unanswered (see Requests to Vensure's CEO).",
       "category": "Benefits & Open Enrollment",
       "account": "CROSSPEAK SOLUTIONS — 45248",
       "opened": "2026-10-15",
-      "updated": "2026-10-16",
+      "updated": "2026-12-10",
       "players": [
         {
           "id": "nate-schoenbrun",
@@ -2165,18 +2306,317 @@
           "role": "Client Growth Consultant, Vensure",
           "party": "vensure",
           "text": "'Unfortunately, your group was declined from our master plan.' Says he is working with Vensure's Open Market team on alternatives and asks to set up a call with a Benefits Consultant. No reason for the decline is given."
+        },
+        {
+          "date": "2026-10-16",
+          "time": "8:19 PM ET",
+          "actor": "Zane Perry",
+          "role": "Managing Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Asks by 10/21 for a copy of everything submitted and the specific decline reason, and requests a meeting with Vensure's CEO (to Nate Schoenbrun, Richard Heckner, Elizabeth Kinsella and Benjamin Shahar)."
+        },
+        {
+          "date": "2026-10-19",
+          "time": "10:27 AM ET",
+          "actor": "Nate Schoenbrun",
+          "role": "Client Growth Consultant, Vensure",
+          "party": "vensure",
+          "text": "Says underwriting cited demographic and medical-risk factors, lists the documents reviewed (census, invoice, plan details, claims history, utilization report), and says the Open Market team is working on 1/1/2027 alternatives. The CEO meeting request is not addressed."
+        },
+        {
+          "date": "2026-10-19",
+          "time": "12:32 PM ET",
+          "actor": "Zane Perry",
+          "role": "Managing Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Asks that all related documents be preserved and asks: 'What day and time is my meeting with your CEO?'"
+        },
+        {
+          "date": "2026-10-19",
+          "time": "12:42 PM ET",
+          "actor": "Nate Schoenbrun",
+          "role": "Client Growth Consultant, Vensure",
+          "party": "vensure",
+          "text": "Says the team is still working on quotes and proposes a call with a Benefits Consultant about 'another option.'"
+        },
+        {
+          "date": "2026-10-19",
+          "time": "12:43 PM ET",
+          "actor": "Zane Perry",
+          "role": "Managing Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Offers to fly in to meet the CEO in person and asks why his requests to meet have not been acknowledged or granted. No reply addresses it."
+        },
+        {
+          "date": "2026-10-19",
+          "time": "1:06 PM ET",
+          "actor": "Nick Boeschen",
+          "role": "President & CEO, UNIQ Benefit Solutions (broker)",
+          "party": "other",
+          "text": "Has heard back from four carriers, with about four more pending.",
+          "partyLabel": "Broker"
+        },
+        {
+          "date": "2026-11-10",
+          "time": "12:41 PM ET",
+          "actor": "Nate Schoenbrun",
+          "role": "Client Growth Consultant, Vensure",
+          "party": "vensure",
+          "text": "Recommends an ICHRA (individual-coverage reimbursement arrangement) and says open-market plans are considered only above 10 enrolled lives. Vensure's promised open-market quotes do not arrive."
+        },
+        {
+          "date": "2026-11-23",
+          "time": "5:26 PM ET",
+          "actor": "Zane Perry",
+          "role": "Managing Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Declines the ICHRA option for 2027: 'The cost came in well above our other options.'"
+        },
+        {
+          "date": "2026-12-01",
+          "time": "8:18 AM ET",
+          "actor": "Zane Perry",
+          "role": "Managing Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Signs the broker-sourced Trustmark 2027 renewal (January 1 effective, two plan options) and tells Vensure."
+        },
+        {
+          "date": "2026-12-04",
+          "time": "2:59 PM ET",
+          "actor": "Zane Perry",
+          "role": "Managing Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Sends Vensure the executed Trustmark agreement and plan documents."
         }
       ],
       "asks": [
-        "A copy of everything submitted for the 1/1/2027 Master Plan underwriting, and the specific reason the group was declined.",
-        "A meeting with Vensure's CEO to review this and the other open issues on this log.",
-        "Replacement January 1, 2027 coverage at comparable rates and terms, delivered in time for a normal open enrollment and without moving CrossPeak to a second benefits cycle."
+        "A meeting with Vensure's CEO to review this and the other open issues on this log (asked 10/16, 10/19 twice; unanswered). Carried to #10.",
+        "PARTLY ANSWERED 10/19 — Vensure listed the documents reviewed but did not provide copies.",
+        "DONE 10/19 — Vensure gave the underwriting reason for the decline.",
+        "DONE 12/1 — Replacement January 1, 2027 coverage secured through CrossPeak's broker (Trustmark), not through Vensure."
       ],
       "references": [
         "Email: \"Update on Your Health Plan Options\", Nate Schoenbrun to Zane Perry, 10/15/2026, copying Brittany Taylor and Brittany Shively.",
         "Email: \"Benefits Discussion and 1/1/27 Go-Live Planning\", 9/8/2026, and the 9/9/2026 benefits strategy call.",
         "Broker underwriting submission to Vensure, 9/29/2026 (see escalation #01).",
         "Related: escalation #01 (ancillary renewal timing and the single January 1 cycle)."
+      ]
+    },
+    {
+      "id": "10",
+      "slug": "2027-renewal-open-enrollment-setup",
+      "title": "2027 renewal and open enrollment: no named Vensure owner, ancillary contract sent the day it was due",
+      "state": "open",
+      "status": "Open: Trustmark's 2027 medical documents were executed 12/4, but as of 12/10 no open-enrollment dates are confirmed in writing. Vensure did not name an owner while CrossPeak asked daily on 12/7 and 12/8, and sent the 2027 ancillary contract on 12/10 with a same-day signature deadline and no prior review. Trustmark requires all January 1 enrollments online by 12/31.",
+      "category": "Benefits & Open Enrollment",
+      "account": "CROSSPEAK SOLUTIONS — 45248",
+      "opened": "2026-12-01",
+      "updated": "2026-12-10",
+      "players": [
+        {
+          "id": "brittany-shively",
+          "issueRole": "AVP, Service Operations; relayed status from 12/4 to 12/10"
+        },
+        {
+          "id": "nate-schoenbrun",
+          "issueRole": "Sent the 2027 ancillary contract on 12/10 with a same-day deadline; leading the ancillary renewal"
+        },
+        {
+          "id": "brittany-taylor",
+          "issueRole": "Account manager; forwarded the renewal request on 12/1"
+        },
+        {
+          "id": "nick-boeschen",
+          "issueRole": "CrossPeak's broker; secured the Trustmark renewal and sent Vensure the Benefit Election Contract on 12/8"
+        },
+        {
+          "id": "zane-perry",
+          "issueRole": "Raised the escalation on behalf of CrossPeak"
+        }
+      ],
+      "summary": "After the Master Plan decline (#09), CrossPeak and its broker renewed Trustmark for January 1, 2027 and told Vensure on 12/1, with an open-enrollment target of Dec 7 to 11. Vensure's platform runs open enrollment, so its benefits team must build the plans and the 50% employer contribution. The executed documents reached Vensure on 12/4. On 12/7 and 12/8 CrossPeak asked repeatedly for one named owner and for open-enrollment dates. Vensure said turnaround is five business days during peak January renewals, that no representative had been assigned, and that the build was waiting on the medical contract (sent by the broker 12/8) and a new Benefit Administration Services Addendum (first requested 12/8, signed 12/9). CrossPeak asked for the ancillary renewal details on 12/9. Vensure sent the ancillary contract at 10:03 AM on 12/10 as due that day, and CrossPeak signed it within about 90 minutes without the walkthrough it had asked for.",
+      "impact": [
+        "The Dec 7 to 11 open-enrollment target was missed. Under Trustmark's rules, changes after 12/9 miss the January invoice and every January 1 enrollment must be completed by 12/31.",
+        "Vensure answered 'not yet assigned' on 12/7 and twice on 12/8 when asked who owned the renewal.",
+        "Prerequisites surfaced one at a time (the medical contract, then the addendum, both on 12/8), four days after the executed documents arrived.",
+        "The 2027 ancillary contract had to be signed under a same-day deadline with no summary of rates, plan changes or effective dates, though CrossPeak had asked for exactly that on 12/9."
+      ],
+      "asks": [
+        "Confirm in writing the one Vensure owner of the 2027 renewal and open enrollment.",
+        "Open-enrollment window dates, with every enrollment completed well before Trustmark's 12/31 cutoff.",
+        "Both plans and the 50% employer contribution configured, with payroll deductions confirmed.",
+        "Coverage effective 1/1 for the 12/1 new hire (M.G.).",
+        "A written summary of the signed 2027 ancillary renewal: rates, plan changes and effective dates.",
+        "The cost of offering HSA and FSA options, and whether employers typically match FSA contributions (asked 12/10).",
+        "A meeting with Vensure's CEO (see Requests to Vensure's CEO)."
+      ],
+      "references": [
+        "Email thread: \"Renewal Information for tomorrow\", 11/9 to 12/10/2026 (Vensure, CrossPeak and UNIQ).",
+        "Email: \"BEC Signature Needed Today\", Nate Schoenbrun to Zane Perry, 12/10/2026."
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-01",
+          "time": "8:18 AM ET",
+          "actor": "Zane Perry",
+          "role": "Managing Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Tells Vensure CrossPeak is renewing Trustmark (two plans, 50% employer contribution, same ancillaries) and asks to schedule open enrollment for Dec 7 to 11."
+        },
+        {
+          "date": "2026-12-01",
+          "time": "8:23 AM ET",
+          "actor": "Brittany Taylor",
+          "role": "Service Operations Supervisor, Vensure",
+          "party": "vensure",
+          "text": "Forwards the request to Brittany Shively and Nate Schoenbrun."
+        },
+        {
+          "date": "2026-12-01",
+          "time": "1:20 PM ET",
+          "actor": "Nick Boeschen",
+          "role": "President & CEO, UNIQ Benefit Solutions (broker)",
+          "party": "other",
+          "text": "Relays Trustmark's rules: all January 1 enrollments online by 12/31; changes after 12/9 appear on the February invoice.",
+          "partyLabel": "Broker"
+        },
+        {
+          "date": "2026-12-04",
+          "time": "2:59 PM ET",
+          "actor": "Zane Perry",
+          "role": "Managing Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Sends Vensure the executed Trustmark documents and asks for open-enrollment setup, payroll deductions, and 1/1 coverage for the 12/1 new hire."
+        },
+        {
+          "date": "2026-12-04",
+          "time": "4:43 PM ET",
+          "actor": "Brittany Shively",
+          "role": "AVP, Service Operations, Vensure",
+          "party": "vensure",
+          "text": "Sending to the benefits team; '12/7 OE date is not going to be a realistic timeline.'"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "8:27 AM ET",
+          "actor": "Zane Perry",
+          "role": "Managing Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Notes this is Vensure's first movement six days after the request and asks for kickoff and open-enrollment dates by end of day."
+        },
+        {
+          "date": "2026-12-07",
+          "time": "1:22 PM ET",
+          "actor": "Zane Perry",
+          "role": "Managing Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Asks for one named owner at Vensure and for confirmed dates."
+        },
+        {
+          "date": "2026-12-07",
+          "time": "4:20 PM ET",
+          "actor": "Brittany Shively",
+          "role": "AVP, Service Operations, Vensure",
+          "party": "vensure",
+          "text": "Standard turnaround is five business days amid the volume of January 1 renewals; no representative assigned yet."
+        },
+        {
+          "date": "2026-12-08",
+          "time": "11:24 AM ET",
+          "actor": "Brittany Shively",
+          "role": "AVP, Service Operations, Vensure",
+          "party": "vensure",
+          "text": "No owner named yet; a separate team is doing the back-end build; no open-enrollment dates."
+        },
+        {
+          "date": "2026-12-08",
+          "time": "4:15 PM ET",
+          "actor": "Brittany Shively",
+          "role": "AVP, Service Operations, Vensure",
+          "party": "vensure",
+          "text": "A representative 'has not yet been assigned.'"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "4:19 PM ET",
+          "actor": "Brittany Shively",
+          "role": "AVP, Service Operations, Vensure",
+          "party": "vensure",
+          "text": "Configuration cannot proceed until Vensure receives the medical Benefit Election Contracts."
+        },
+        {
+          "date": "2026-12-08",
+          "time": "5:02 PM ET",
+          "actor": "Brittany Shively",
+          "role": "AVP, Service Operations, Vensure",
+          "party": "vensure",
+          "text": "First asks for a new Benefit Administration Services Addendum to complete the renewal."
+        },
+        {
+          "date": "2026-12-08",
+          "time": "6:13 PM ET",
+          "actor": "Nick Boeschen",
+          "role": "President & CEO, UNIQ Benefit Solutions (broker)",
+          "party": "other",
+          "text": "Has sent Vensure the Benefit Election Contract.",
+          "partyLabel": "Broker"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "1:33 PM ET",
+          "actor": "Zane Perry",
+          "role": "Managing Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Asks for the ancillary renewal details: rates, plan changes and effective dates."
+        },
+        {
+          "date": "2026-12-09",
+          "time": "9:32 PM ET",
+          "actor": "Zane Perry",
+          "role": "Managing Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Signs the addendum; notes he has still seen nothing on the ancillary renewal."
+        },
+        {
+          "date": "2026-12-10",
+          "time": "10:03 AM ET",
+          "actor": "Nate Schoenbrun",
+          "role": "Growth Business Consultant, Vensure",
+          "party": "vensure",
+          "text": "Sends the 2027 ancillary Benefit Election Contract: 'I do need your signature today.'"
+        },
+        {
+          "date": "2026-12-10",
+          "time": "10:11 AM ET",
+          "actor": "Brittany Shively",
+          "role": "AVP, Service Operations, Vensure",
+          "party": "vensure",
+          "text": "'Nate is spearheading that for you.'"
+        },
+        {
+          "date": "2026-12-10",
+          "time": "11:31 AM ET",
+          "actor": "Zane Perry",
+          "role": "Managing Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Asks for material explaining what he is signing; says it should have been reviewed with him a month or two earlier."
+        },
+        {
+          "date": "2026-12-10",
+          "time": "11:33 AM ET",
+          "actor": "Zane Perry",
+          "role": "Managing Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Asks why the contract came the day it was due and asks Nate to schedule a meeting with Vensure's CEO that day."
+        },
+        {
+          "date": "2026-12-10",
+          "time": "11:35 AM ET",
+          "actor": "Zane Perry",
+          "role": "Managing Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Signs the contract, then asks what HSA and FSA options would cost."
+        }
       ]
     }
   ]

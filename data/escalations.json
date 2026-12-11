@@ -3,9 +3,9 @@
     {
       "id": "01",
       "slug": "ancillary-open-enrollment-2026",
-      "title": "Ancillary benefits renewal timing (6/30) — resolved with a single January 1 cycle",
-      "status": "Closed — exception granted 6/18 (ancillaries aligned to the 1/1 renewal), and on 9/8–9/9 Vensure (Nate Schoenbrun) committed to a single January 1 cycle for 2027",
-      "statusShort": "Closed — single January 1 cycle",
+      "title": "Ancillary benefits: a June 30 lapse disclosed three months after enrollment",
+      "status": "Closed — after CrossPeak escalated, Vensure aligned the ancillary plans to January 1 (6/18).",
+      "statusShort": "Closed — aligned to January 1",
       "category": "Benefits & Open Enrollment",
       "account": "CROSSPEAK SOLUTIONS — 45248",
       "opened": "2026-06-12",
@@ -397,7 +397,7 @@
         }
       ],
       "asks": [
-        "None outstanding — CrossPeak and Vensure are aligned on a single January 1 benefits cycle for 2027."
+        "None outstanding."
       ],
       "references": [
         "Email cluster (Nov 2025 – Jun 2026), ~9 threads, incl.: \"Action Requested: Open Enrollment Dates Available Now — CROSSPEAK SOLUTIONS — 45248\"; \"2026 Open Enrollment Crosspeak Solutions\"; \"Vensure — Medical 1/1\"; \"Meeting follow up\"; \"Crosspeak Solutions: Benefit Timeline\".",
@@ -416,10 +416,10 @@
     {
       "id": "02",
       "slug": "payroll-near-miss-april-2026",
-      "title": "Late payroll on 4/15 during Vensure’s team transition — stabilized",
+      "title": "Late payroll on April 15, two days after Vensure's reorganization",
       "state": "closed",
-      "status": "Closed — payroll stabilized; the occasional entry errors since have each been corrected quickly",
-      "statusShort": "Closed — payroll stabilized",
+      "status": "Closed — payroll has run on time since. The written root-cause explanation and goodwill credit CrossPeak asked for were never provided.",
+      "statusShort": "Closed — no root cause given",
       "kudos": {
         "title": "Corrective action — credit where it's due",
         "heroIds": [
@@ -537,7 +537,7 @@
         }
       ],
       "asks": [
-        "None outstanding — payroll has been stable, and Brittany Taylor’s team corrects entry errors quickly when they come up."
+        "A written root-cause explanation and the goodwill credit requested after the 4/15 late payroll."
       ],
       "references": [
         "Email thread 'Payroll' / late-run escalation (April 2026); Vensure 'Service Operations' reorg announcement (effective 4/13/2026).",
@@ -548,9 +548,9 @@
     {
       "id": "03",
       "slug": "state-tax-registration-2026",
-      "title": "Multi-state tax registration and access after the PEO migration — completed 9/16",
-      "status": "Closed — resolved 9/16: all four states (SC, IL, GA, CA) registered and accessible to Vensure. Two small penalty items to wrap up (CA EDD $147.83; SC/IL)",
-      "statusShort": "Closed — all four states registered 9/16",
+      "title": "Four states without tax registration for about 40 weeks",
+      "status": "Closed — all four states registered 9/16, after CrossPeak did much of the recovery work. Penalties in California ($147.83), South Carolina and Illinois are still unsettled.",
+      "statusShort": "Closed — penalties unsettled",
       "category": "State Tax & Registration",
       "account": "CROSSPEAK SOLUTIONS — 45248",
       "opened": "2026-03-02",
@@ -807,8 +807,8 @@
         }
       ],
       "asks": [
-        "Wrap-up: confirm how the California EDD Q1 2026 notice ($147.83 in penalties and interest) will be handled — Vensure offered on 7/2 to take care of it.",
-        "Wrap-up: confirm whether the South Carolina and Illinois penalties and interest from the registration period will be covered."
+        "Settle the California penalty ($147.83), which Vensure offered to handle on 7/2.",
+        "Confirm who pays the South Carolina and Illinois penalties."
       ],
       "references": [
         "CrossPeak-maintained 'Vensure State Registration — Open Issues Tracker' (Google Doc).",
@@ -832,9 +832,9 @@
     {
       "id": "04",
       "slug": "account-never-properly-onboarded",
-      "title": "New-hire policy and agreement templates added to onboarding — resolved 7/15",
-      "status": "Closed — resolved 7/15: one hire's documents signed after Vensure relaunched onboarding; CrossPeak collected the other hire's signature itself; future hires sign during e-onboarding",
-      "statusShort": "Closed — resolved 7/15",
+      "title": "New hires started with no company documents to sign",
+      "status": "Closed — fixed 7/15; future hires sign CrossPeak's documents during e-onboarding.",
+      "statusShort": "Closed — fixed 7/15",
       "category": "Onboarding / Implementation",
       "account": "CROSSPEAK SOLUTIONS — 45248",
       "opened": "2026-06-15",
@@ -990,7 +990,7 @@
         }
       ],
       "asks": [
-        "None outstanding — future hires sign CrossPeak’s documents during e-onboarding."
+        "None outstanding."
       ],
       "references": [
         "Email threads: 'New Hire Onboarding — T.M. & O.S. (starting 6/15)'; 'CrossPeak Onboarding Policies & Employee Handbook — please load and send for signature'; 'Request for Leadership Alignment Meeting'; 'Meeting follow up' (5/15 responsibilities).",
@@ -1002,10 +1002,10 @@
     {
       "id": "05",
       "slug": "401k-slavic-breakdown",
-      "title": "401(k) after the migration — statements, loan repayments and eligibility notices",
+      "title": "401(k): loan repayments missed, eligibility notices unconfirmed",
       "state": "open",
-      "status": "Open: the October-eligible new hire enrolled (10/26), but Vensure's Retirement team has still not confirmed whether eligibility notices are being sent (asked 9/30).",
-      "statusShort": "Open — eligibility notices unconfirmed",
+      "status": "Open — Vensure has not confirmed whether eligibility notices are being sent (asked 9/30).",
+      "statusShort": "Open — notices unconfirmed",
       "kudos": {
         "title": "Original issue resolved — thank you to the team",
         "heroIds": [],
@@ -1151,8 +1151,8 @@
         }
       ],
       "asks": [
-        "Vensure Retirement team: confirm whether eligibility notices are being sent, and share the workflow for future enrollments (inquiry opened 9/30).",
-        "DONE 10/26 — the October-eligible new hire (H.R.) is enrolled in the 401(k)."
+        "Confirm whether 401(k) eligibility notices are being sent, and share the enrollment workflow (asked 9/30).",
+        "DONE 10/26 — the October-eligible new hire (H.R.) is enrolled."
       ],
       "references": [
         "Slack DM (Zane ↔ affected employee, 4/22/2026): could not access 401(k) since moving to Vensure; no statement of posts; deductions not taken for many pay periods.",
@@ -1163,9 +1163,9 @@
     {
       "id": "06",
       "slug": "rep-turnover-no-account-owner",
-      "title": "Account ownership after early turnover — now anchored by Brittany Taylor",
+      "title": "No account owner: contacts left or changed with no handoff",
       "state": "closed",
-      "status": "Closed — Brittany Taylor is CrossPeak’s account manager and Brittany Shively (AVP, Service Operations) drives escalations; on 9/29 Vensure’s Head of Delivery committed to the account’s first cadence calls",
+      "status": "Closed — Brittany Taylor is the account manager. Vensure promised regular account calls on 9/29.",
       "statusShort": "Closed — account manager named",
       "kudos": {
         "title": "Who showed up",
@@ -1222,6 +1222,14 @@
         "Repeated 'who is my contact?' requests reflect time lost to chasing ownership instead of resolving issues."
       ],
       "timeline": [
+        {
+          "date": "2026-03-17",
+          "time": "",
+          "actor": "Zane Perry",
+          "role": "Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "\"We never had a proper Team CrossPeak kickoff and I have a ton of questions.\" No reply until 5/8, including on an urgent Arizona state letter."
+        },
         {
           "date": "2026-04-13",
           "time": "",
@@ -1320,7 +1328,7 @@
         }
       ],
       "asks": [
-        "None outstanding — Brittany Taylor is CrossPeak’s account manager, and Vensure is setting up cadence calls (committed 9/29)."
+        "None outstanding."
       ],
       "references": [
         "Email 'Handoff' (5/11/2026) and 'Introducing Your Client Growth Consultant' (5/11–5/14/2026).",
@@ -1331,8 +1339,8 @@
     {
       "id": "07",
       "slug": "i9-approval-payroll-halt-2026",
-      "title": "New-hire I-9 approval stuck in PrismHR — resolved 6/26",
-      "status": "Closed — payroll unblocked 6/26, and later I-9s have gone through the normal flow",
+      "title": "Broken I-9 approval link held up payroll",
+      "status": "Closed — payroll unblocked 6/26; later I-9s have worked normally.",
       "statusShort": "Closed — resolved 6/26",
       "category": "Onboarding / Payroll",
       "account": "CROSSPEAK SOLUTIONS — 45248",
@@ -1467,7 +1475,7 @@
         }
       ],
       "asks": [
-        "None outstanding — the I-9 approval flow works as expected (confirmed 7/21)."
+        "None outstanding."
       ],
       "references": [
         "Email threads (June 2026): 'I-9 Section 2 Approval needed (CROSSPEAK SOLUTIONS)'; 'ACTION REQUIRED: I-9 Needs Verification'; 'CrossPeak Solutions — New Employee'.",
@@ -1479,9 +1487,9 @@
     {
       "id": "08",
       "slug": "terminated-employees-billed-trustmark-2026",
-      "title": "Medical plan hires and terminations not reaching the carrier — corrected",
-      "status": "Closed — Vensure now sends the broker a change report every payroll (since 10/19), Trustmark honored the actual termination dates for the three former employees, and the second 2026 hire (O.S.) was enrolled through Trustmark's late-enrollment form submitted 10/26. CrossPeak's broker recovered the overbilled premiums with the carrier. Remaining paperwork (Trustmark's written credit and the promised hire and termination walkthroughs) was followed up on 12/10.",
-      "statusShort": "Closed — enrollments corrected",
+      "title": "Former employees left on the medical plan: about $25,700 overbilled",
+      "status": "Closed — CrossPeak found the errors and, with its broker, got Trustmark to honor the real termination dates and fix the missed enrollments. Trustmark's written credit and the walkthroughs Vensure promised on 9/29 are still outstanding.",
+      "statusShort": "Closed — fixed by CrossPeak",
       "category": "Benefits & Offboarding",
       "account": "CROSSPEAK SOLUTIONS — 45248",
       "opened": "2026-09-24",
@@ -2122,15 +2130,11 @@
         }
       ],
       "asks": [
-        "Vensure and UNIQ: confirm O.S. is enrolled with Trustmark and refund any premiums deducted while she was not covered.",
-        "Vensure: cover any costs from the missed O.S. enrollment (asked 10/19; no reply).",
-        "Trustmark: confirm in writing the credit amount and how it will be applied to CrossPeak’s account (asked 9/30).",
-        "DONE 10/22 — Trustmark approved H.R.'s enrollment as a one-time exception.",
-        "Vensure: hold the two or three end-to-end walkthroughs of the hire and termination process committed on 9/29, with the broker included.",
-        "DONE 10/19 — Vensure now sends the broker an employee change report every payroll.",
-        "Vensure: confirm the credit addendum discussed on 9/29, if still needed, once Trustmark’s credit is final.",
-        "DONE 9/29 — Vensure set up the broker’s access to its system.",
-        "DONE 9/30 — Trustmark approved the actual termination dates."
+        "Hold the two or three hire-and-termination walkthroughs promised on 9/29, with the broker.",
+        "Cover any costs from the missed O.S. enrollment (asked 10/19; no reply).",
+        "DONE 10/19 — Vensure now sends the broker a change report every payroll.",
+        "DONE 9/30 — Trustmark honored the actual termination dates.",
+        "DONE 9/29 — the broker has access to Vensure's system."
       ],
       "references": [
         "Email thread 'Vensure - Medical Documents Needed' (September 24–25, 2026).",
@@ -2237,10 +2241,10 @@
     {
       "id": "09",
       "slug": "jan-1-2027-master-plan-declined",
-      "title": "January 1, 2027 Master Plan: committed in September, declined in October",
+      "title": "2027 medical plan promised in September, withdrawn in October",
       "state": "closed",
-      "status": "Closed — CrossPeak secured January 1, 2027 medical coverage through its broker's Trustmark renewal (signed 12/1). Vensure gave the decline reason on 10/19; its promised open-market quotes did not arrive, and the ICHRA option it offered was declined on cost. The request to meet Vensure's CEO is still unanswered (see Requests to Vensure's CEO).",
-      "statusShort": "Closed — 2027 coverage secured via broker",
+      "status": "Closed — CrossPeak found its own 2027 coverage through its broker (signed 12/1). Vensure's promised quotes never arrived.",
+      "statusShort": "Closed — CrossPeak found coverage",
       "category": "Benefits & Open Enrollment",
       "account": "CROSSPEAK SOLUTIONS — 45248",
       "opened": "2026-10-15",
@@ -2399,10 +2403,9 @@
         }
       ],
       "asks": [
-        "A meeting with Vensure's CEO to review this and the other open issues on this log (asked 10/16, 10/19 twice; unanswered). Carried to #10.",
-        "PARTLY ANSWERED 10/19 — Vensure listed the documents reviewed but did not provide copies.",
-        "DONE 10/19 — Vensure gave the underwriting reason for the decline.",
-        "DONE 12/1 — Replacement January 1, 2027 coverage secured through CrossPeak's broker (Trustmark), not through Vensure."
+        "Copies of the documents underwriting reviewed (asked 10/16; not provided).",
+        "A meeting with Vensure's CEO (asked 10/16 and twice on 10/19; unanswered). Carried to #10.",
+        "DONE 10/19 — Vensure gave the underwriting reason for the decline."
       ],
       "references": [
         "Email: \"Update on Your Health Plan Options\", Nate Schoenbrun to Zane Perry, 10/15/2026, copying Brittany Taylor and Brittany Shively.",
@@ -2414,10 +2417,10 @@
     {
       "id": "10",
       "slug": "2027-open-enrollment-not-driven-by-vensure",
-      "title": "2027 open enrollment: Vensure is not driving it, so CrossPeak is; ancillary contract sent the day it was due with no discussion",
+      "title": "2027 open enrollment: no dates, no documents, no owner",
       "state": "open",
-      "status": "Open: as the PEO running benefits administration, Vensure should be driving the 2027 renewal and open enrollment. Instead CrossPeak has driven every step: it secured the Trustmark renewal through its own broker, set the open-enrollment target, chased Vensure daily for an owner and dates, and pulled out each prerequisite. On 12/10 Vensure sent the 2027 ancillary contract on the day it was due, with no prior discussion and no information on rates, plan changes or effective dates. On 12/11, the day after that contract was signed, Vensure asked whether four plans it shows as missing or waived should be kept. As of 12/11 at 3 PM ET, the open-enrollment dates and employee documentation promised for that day have not arrived, Trustmark requires every January 1 enrollment online by 12/31, and CrossPeak's requests to meet Vensure's CEO remain unanswered.",
-      "statusShort": "Open — no enrollment dates as of 12/11",
+      "status": "Open — three weeks before January 1 there are no enrollment dates, no employee materials and no named owner. Vensure is emailing CrossPeak staff deadlines management has never seen. Trustmark needs every enrollment done by 12/31.",
+      "statusShort": "Open — no dates, 3 weeks out",
       "category": "Benefits & Open Enrollment",
       "account": "CROSSPEAK SOLUTIONS — 45248",
       "opened": "2026-12-01",
@@ -2454,14 +2457,13 @@
         "On 12/11 Vensure still had the plan list wrong (four ancillary plans shown missing or waived) after the contract was signed, and CrossPeak learned Vensure was emailing dates to its staff without telling its Managing Partner."
       ],
       "asks": [
-        "A meeting with Vensure's CEO about how the 2027 renewal and open enrollment have been handled, and the year's other open issues (asked 12/10; see Requests to meet Vensure's CEO).",
-        "Confirm in writing the one Vensure owner who will drive the 2027 renewal and open enrollment to completion.",
-        "Open-enrollment window dates, with every enrollment completed well before Trustmark's 12/31 cutoff.",
-        "Both plans and the 50% employer contribution configured, with payroll deductions confirmed.",
-        "Coverage effective 1/1 for the 12/1 new hire (M.G.).",
-        "A written summary of the signed 2027 ancillary renewal: rates, plan changes and effective dates.",
-        "Correct the Benefit Election Contract so all four ancillary plans (Chubb Voluntary Permanent Life, LegalShield, Telemedicine, Telemedicine + Vital Scan) are offered employee-paid (confirmed 12/11).",
-        "Send the final open-enrollment dates, employee documentation and answers to the employees' questions in writing, to Zane Perry first, before anything goes to CrossPeak staff."
+        "One named Vensure owner to finish the 2027 renewal and open enrollment.",
+        "Enrollment dates and employee materials, in writing, sent to Zane Perry before anything goes to staff, so every enrollment is done before Trustmark's 12/31 cutoff.",
+        "A clear answer on the three-day HSA/FSA deadline Vensure emailed to CrossPeak employees.",
+        "Both medical plans and the 50% employer contribution set up, with payroll deductions confirmed.",
+        "Coverage from 1/1 for the 12/1 new hire (M.G.).",
+        "A written summary of the signed ancillary renewal (rates, changes, effective dates), with all four plans offered employee-paid: Chubb Voluntary Permanent Life, LegalShield, Telemedicine, Telemedicine + Vital Scan.",
+        "A meeting with Vensure's CEO (see Requests to meet Vensure's CEO)."
       ],
       "references": [
         "Email: \"BEC Signature Needed Today\", Nate Schoenbrun to Zane Perry, 12/10/2026.",
@@ -2699,9 +2701,9 @@
     {
       "id": "11",
       "slug": "new-hire-background-check-status-2026-11",
-      "title": "New-hire background check: three weeks and four follow-ups to get a status",
-      "status": "Closed — on 12/10 Vensure confirmed the check was \"settled, all was clear,\" but only after CrossPeak asked a fourth time. The request went out 11/17, the PrismHR status link did not load, and the new hire (M.G.) started 12/1 with no confirmation from Vensure that her check had cleared.",
-      "statusShort": "Closed — cleared, confirmed only when asked",
+      "title": "New-hire background check: four requests to get an answer",
+      "status": "Closed — the check cleared, but Vensure confirmed it only on 12/10, nine days after the hire started, and only when asked.",
+      "statusShort": "Closed — confirmed only when asked",
       "category": "Onboarding",
       "account": "CROSSPEAK SOLUTIONS — 45248",
       "opened": "2026-11-23",
@@ -2727,7 +2729,7 @@
         "It took four requests over three weeks (11/23, 11/26, 11/30 thread, 12/9) to get a one-line answer."
       ],
       "asks": [
-        "A working way for CrossPeak to see background-check status in PrismHR, and written confirmation of every result before a hire's start date."
+        "A working background-check status view in PrismHR, and written confirmation of every result before a hire's start date."
       ],
       "references": [
         "Email thread: \"Background check status - Melissa Gambino\", 11/23 to 12/10/2026 (Vensure and CrossPeak). The new hire is referenced by initials only; no report contents are published."
@@ -2799,6 +2801,1207 @@
         }
       ],
       "state": "closed"
+    },
+    {
+      "id": "12",
+      "slug": "contract-drafts-2025",
+      "title": "Contract: agreed changes left out of three drafts",
+      "status": "Closed — resolved by an addendum before signing.",
+      "statusShort": "Closed — fixed by addendum",
+      "category": "Contract",
+      "account": "CROSSPEAK SOLUTIONS — 45248",
+      "opened": "2025-11-10",
+      "updated": "2025-11-19",
+      "players": [
+        {
+          "id": "arron-drye",
+          "issueRole": "Approved the changes, then sent drafts without them"
+        },
+        {
+          "id": "brie-dixon",
+          "issueRole": "Business Consultant on the deal"
+        }
+      ],
+      "summary": "On 11/13/2025 Vensure's Regional VP said he was approving CrossPeak's requested contract changes. The drafts sent 11/14, 11/17 and 11/19 still contained the one-sided indemnity and the $500-per-employee penalty, and Vensure said CrossPeak was misreading them.",
+      "impact": [
+        "Two weeks of lost negotiation time, which squeezed the 2026 enrollment that followed (#13)."
+      ],
+      "timeline": [
+        {
+          "date": "2025-11-13",
+          "time": "",
+          "actor": "Arron Drye",
+          "role": "Regional Vice President, Vensure",
+          "party": "vensure",
+          "text": "Says he is approving the requested changes; corrected drafts promised by Monday."
+        },
+        {
+          "date": "2025-11-19",
+          "time": "",
+          "actor": "Zane Perry",
+          "role": "Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "\"You are sending me basically the same agreement back every time.\""
+        },
+        {
+          "date": "2025-11-19",
+          "time": "",
+          "actor": "Zane Perry",
+          "role": "Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Changes finally made by addendum before signing."
+        }
+      ],
+      "asks": [
+        "None outstanding."
+      ],
+      "references": [
+        "Email threads: \"Concerns on CSA\", \"Vensure Docusign\", \"Updates\" (Nov 2025)."
+      ],
+      "state": "closed"
+    },
+    {
+      "id": "13",
+      "slug": "open-enrollment-2026",
+      "title": "2026 open enrollment: holiday window, untested portal",
+      "status": "Closed — portal errors fixed 12/19, mid-enrollment.",
+      "statusShort": "Closed — portal fixed 12/19",
+      "category": "Benefits & Open Enrollment",
+      "account": "CROSSPEAK SOLUTIONS — 45248",
+      "opened": "2025-12-01",
+      "updated": "2025-12-20",
+      "players": [
+        {
+          "id": "angel-deaton",
+          "issueRole": "Implementation Consultant"
+        },
+        {
+          "id": "brie-dixon",
+          "issueRole": "Business Consultant"
+        }
+      ],
+      "summary": "CrossPeak asked on 12/1 and 12/2/2025 who would run enrollment. The window was set for 12/17–12/25, over the holidays. Two days in, the portal had the owners set up wrong, dropped dental plans when children were added, could not edit dependents, and sent reminders at 1:04 AM, three at a time, to people who had already enrolled.",
+      "impact": [
+        "A rushed, confusing first enrollment for every CrossPeak employee."
+      ],
+      "timeline": [
+        {
+          "date": "2025-12-01",
+          "time": "",
+          "actor": "Zane Perry",
+          "role": "Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Asks who will schedule and run open enrollment."
+        },
+        {
+          "date": "2025-12-17",
+          "time": "",
+          "actor": "Angel Deaton",
+          "role": "Implementation Consultant, Vensure",
+          "party": "vensure",
+          "text": "Enrollment opens; window closes 12/25."
+        },
+        {
+          "date": "2025-12-19",
+          "time": "",
+          "actor": "Zane Perry",
+          "role": "Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Reports portal errors: \"I am sure there is usually a testing period we had to skip.\""
+        }
+      ],
+      "asks": [
+        "None outstanding."
+      ],
+      "references": [
+        "Email threads: \"Crosspeak Solutions: Benefit Timeline\", \"I received three 1:04am emails about open enrollment\" (Dec 2025)."
+      ],
+      "state": "closed"
+    },
+    {
+      "id": "14",
+      "slug": "tax-poa-forms-2025",
+      "title": "Tax power-of-attorney forms: a week late, then broken",
+      "status": "Closed — signed 12/23/2025 after three follow-ups and a reissue.",
+      "statusShort": "Closed — signed 12/23",
+      "category": "State Tax & Registration",
+      "account": "CROSSPEAK SOLUTIONS — 45248",
+      "opened": "2025-12-12",
+      "updated": "2025-12-23",
+      "players": [
+        {
+          "id": "brie-dixon",
+          "issueRole": "Promised the forms"
+        },
+        {
+          "id": "amiee-caldwell",
+          "issueRole": "Reissued them"
+        },
+        {
+          "id": "hannah-windish",
+          "issueRole": "Regional Manager on the thread"
+        }
+      ],
+      "summary": "Vensure agreed on 12/12/2025 to send the tax power-of-attorney forms it needed to pay CrossPeak's payroll taxes. CrossPeak asked for them on 12/15, 12/18 and 12/19. They arrived 12/19 with a broken signature field and had to be reissued 12/22.",
+      "impact": [
+        "Put the first payroll's tax filings at risk."
+      ],
+      "timeline": [
+        {
+          "date": "2025-12-12",
+          "time": "",
+          "actor": "Brie Dixon",
+          "role": "Business Consultant, Vensure",
+          "party": "vensure",
+          "text": "Agrees to send the forms by e-signature."
+        },
+        {
+          "date": "2025-12-18",
+          "time": "",
+          "actor": "Zane Perry",
+          "role": "Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "\"I never did get the POA's. Can you please try to send again?\""
+        },
+        {
+          "date": "2025-12-22",
+          "time": "",
+          "actor": "Amiee Caldwell",
+          "role": "Senior Implementation Consultant, Vensure",
+          "party": "vensure",
+          "text": "Reissues the forms after the phone field fails."
+        }
+      ],
+      "asks": [
+        "None outstanding."
+      ],
+      "references": [
+        "Email threads: \"CCI Form\" and DocuSign reminders (Dec 2025)."
+      ],
+      "state": "closed"
+    },
+    {
+      "id": "15",
+      "slug": "medical-ids-january-2026",
+      "title": "No medical ID cards for two weeks after January 1",
+      "status": "Closed — member IDs arrived 1/16/2026.",
+      "statusShort": "Closed — IDs arrived 1/16",
+      "category": "Benefits & Open Enrollment",
+      "account": "CROSSPEAK SOLUTIONS — 45248",
+      "opened": "2025-12-22",
+      "updated": "2026-01-16",
+      "players": [
+        {
+          "id": "angel-deaton",
+          "issueRole": "Sent the enrollment list late"
+        },
+        {
+          "id": "nick-boeschen",
+          "issueRole": "Broker who asked for it"
+        },
+        {
+          "id": "brie-dixon",
+          "issueRole": "Business Consultant"
+        }
+      ],
+      "summary": "The broker asked Vensure for the enrollment list on 12/22 and 12/28/2025. Vensure sent it 12/30, after enrollment closed. Employees had no medical ID cards on 1/5, and rates were not loaded until 1/13, two days before the first payroll with deductions.",
+      "impact": [
+        "Employees went about two weeks without proof of insurance; one had a doctor's appointment on 1/6."
+      ],
+      "timeline": [
+        {
+          "date": "2025-12-28",
+          "time": "",
+          "actor": "Nick Boeschen",
+          "role": "Broker, UNIQ Benefits",
+          "party": "crosspeak",
+          "text": "Broker asks Vensure again for the enrollment list."
+        },
+        {
+          "date": "2025-12-30",
+          "time": "",
+          "actor": "Angel Deaton",
+          "role": "Implementation Consultant, Vensure",
+          "party": "vensure",
+          "text": "Sends the list, after the 12/25 close."
+        },
+        {
+          "date": "2026-01-05",
+          "time": "",
+          "actor": "Zane Perry",
+          "role": "Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "\"The team is losing trust in our new provider.\""
+        },
+        {
+          "date": "2026-01-16",
+          "time": "",
+          "actor": "Zane Perry",
+          "role": "Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Member IDs arrive."
+        }
+      ],
+      "asks": [
+        "None outstanding."
+      ],
+      "references": [
+        "Email threads: \"Crosspeak Solutions: Carrier Access\", \"Trustmark delays\" (Dec 2025–Jan 2026)."
+      ],
+      "state": "closed"
+    },
+    {
+      "id": "16",
+      "slug": "payroll-wires-2026",
+      "title": "Payroll had to be wired four times after a one-wire promise",
+      "status": "Closed — automatic bank debits started 2/26/2026.",
+      "statusShort": "Closed — ACH live 2/26",
+      "category": "Payroll",
+      "account": "CROSSPEAK SOLUTIONS — 45248",
+      "opened": "2025-12-11",
+      "updated": "2026-02-26",
+      "players": [
+        {
+          "id": "amiee-caldwell",
+          "issueRole": "Implementation lead"
+        },
+        {
+          "id": "brie-dixon",
+          "issueRole": "Business Consultant"
+        }
+      ],
+      "summary": "Vensure's welcome email (12/11/2025) said automatic bank debits would start by the second payroll. CrossPeak still had to send same-day wires for payrolls on 1/14, 1/28 and 2/12. Vensure blamed a test deposit CrossPeak never received.",
+      "impact": [
+        "Same-day wires with afternoon cut-offs and money moved between banks early, every payroll for two months."
+      ],
+      "timeline": [
+        {
+          "date": "2025-12-11",
+          "time": "",
+          "actor": "Vensure",
+          "role": "Welcome email",
+          "party": "vensure",
+          "text": "Says automatic debits will be live by the second payroll."
+        },
+        {
+          "date": "2026-02-12",
+          "time": "",
+          "actor": "Zane Perry",
+          "role": "Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "\"I was told that only one payroll would need to go through wire.\""
+        },
+        {
+          "date": "2026-02-26",
+          "time": "",
+          "actor": "Amiee Caldwell",
+          "role": "Senior Implementation Consultant, Vensure",
+          "party": "vensure",
+          "text": "\"ACH is now active.\""
+        }
+      ],
+      "asks": [
+        "None outstanding."
+      ],
+      "references": [
+        "Email threads: \"Welcome to Vensure, Crosspeak Solutions!\", \"ACH for mid month payroll\", \"End of month Payroll\" (Dec 2025–Feb 2026)."
+      ],
+      "state": "closed"
+    },
+    {
+      "id": "17",
+      "slug": "payroll-approval-controls",
+      "title": "Payroll approvals: broken button, missing requests, payroll run without approval",
+      "status": "Open — the 11/13 approval-status error was never explained.",
+      "statusShort": "Open — status bug unanswered",
+      "category": "Payroll",
+      "account": "CROSSPEAK SOLUTIONS — 45248",
+      "opened": "2026-01-13",
+      "updated": "2026-11-18",
+      "players": [
+        {
+          "id": "brittany-taylor",
+          "issueRole": "Payroll owner"
+        },
+        {
+          "id": "amiee-caldwell",
+          "issueRole": "Implementation lead (Jan–Feb)"
+        },
+        {
+          "id": "jose-ochoa",
+          "issueRole": "Sent the 11/10 approval request"
+        },
+        {
+          "id": "jireh-simancas",
+          "issueRole": "Service Operations Supervisor (June)"
+        }
+      ],
+      "summary": "All year, CrossPeak's payroll approval step has not worked reliably. Approval requests went to a personal email (January), the approve button was greyed out (February), Vensure never set a per-check limit so payrolls stalled (March, May), requests stopped reaching CrossPeak (June), Vensure pre-approved a payroll itself (August), and the portal showed conflicting status with no reply for five days (November).",
+      "impact": [
+        "CrossPeak cannot reliably see or control its own payroll before it runs."
+      ],
+      "timeline": [
+        {
+          "date": "2026-01-13",
+          "time": "",
+          "actor": "Zane Perry",
+          "role": "Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Approval emails go to a personal address; nothing appears in the portal."
+        },
+        {
+          "date": "2026-02-12",
+          "time": "",
+          "actor": "Zane Perry",
+          "role": "Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "\"The button was Grey for me when I tried to click it.\" Vensure approves on CrossPeak's behalf."
+        },
+        {
+          "date": "2026-03-26",
+          "time": "",
+          "actor": "Brittany Taylor",
+          "role": "Service Operations Supervisor, Vensure",
+          "party": "vensure",
+          "text": "\"Your company threshold is not set.\" Payroll stalls until CrossPeak approves a limit."
+        },
+        {
+          "date": "2026-06-10",
+          "time": "",
+          "actor": "Zane Perry",
+          "role": "Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "\"It's weird that I don't get approvals.\""
+        },
+        {
+          "date": "2026-08-18",
+          "time": "",
+          "actor": "Brittany Taylor",
+          "role": "Service Operations Supervisor, Vensure",
+          "party": "vensure",
+          "text": "Confirms she pre-approved a correction payroll \"just in case.\""
+        },
+        {
+          "date": "2026-11-13",
+          "time": "",
+          "actor": "Zane Perry",
+          "role": "Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "\"It says it is NOT pending my approval\" while the count says it is. No reply until 11/18."
+        }
+      ],
+      "asks": [
+        "Explain the 11/13 approval-status error and confirm every payroll is routed to CrossPeak for approval.",
+        "Confirm the per-check limit covers commission payrolls."
+      ],
+      "references": [
+        "Email threads: \"Fwd: Payroll Approval needed\", \"Payroll\", \"Threshold Approval\", \"Payroll Threshold Approval\", \"Payroll pending for your approval\" (Jan–Nov 2026)."
+      ],
+      "state": "open"
+    },
+    {
+      "id": "18",
+      "slug": "first-payroll-errors-2026",
+      "title": "First payroll: phone stipends left out, tax jump never explained",
+      "status": "Closed — stipend repaid 1/30; the tax question was never answered.",
+      "statusShort": "Closed — stipend repaid 1/30",
+      "category": "Payroll",
+      "account": "CROSSPEAK SOLUTIONS — 45248",
+      "opened": "2026-01-15",
+      "updated": "2026-01-30",
+      "players": [
+        {
+          "id": "amiee-caldwell",
+          "issueRole": "Implementation lead"
+        }
+      ],
+      "summary": "Vensure's first CrossPeak payroll (1/15/2026) left out the $50 monthly phone stipend. CrossPeak also saw federal and state withholding nearly double; Vensure only suggested employees check their own settings.",
+      "impact": [
+        "Every full-time employee was short on their first Vensure paycheck."
+      ],
+      "timeline": [
+        {
+          "date": "2026-01-21",
+          "time": "",
+          "actor": "Zane Perry",
+          "role": "Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "\"The federal and state taxes almost doubled this last payroll run.\""
+        },
+        {
+          "date": "2026-01-30",
+          "time": "",
+          "actor": "Amiee Caldwell",
+          "role": "Senior Implementation Consultant, Vensure",
+          "party": "vensure",
+          "text": "Missed stipend paid in the 1/30 payroll."
+        }
+      ],
+      "asks": [
+        "None outstanding."
+      ],
+      "references": [
+        "Email thread: \"Payroll run notes\" (Jan 2026)."
+      ],
+      "state": "closed"
+    },
+    {
+      "id": "19",
+      "slug": "calsavers-advice-2026",
+      "title": "California retirement notice: Vensure said no action needed; it was wrong",
+      "status": "Closed — Vensure's 401(k) partner corrected the advice.",
+      "statusShort": "Closed — corrected by partner",
+      "category": "State Tax & Registration",
+      "account": "CROSSPEAK SOLUTIONS — 45248",
+      "opened": "2026-01-20",
+      "updated": "2026-01-22",
+      "players": [
+        {
+          "id": "brie-dixon",
+          "issueRole": "Gave the wrong answer"
+        },
+        {
+          "id": "bracken-el-bakri",
+          "issueRole": "Corrected it"
+        }
+      ],
+      "summary": "California sent CrossPeak a \"Legal Deadline Missed\" notice for its CalSavers retirement program. After two follow-ups, Vensure's consultant said no action was needed. The same day, Vensure's 401(k) partner said action was required to avoid penalties.",
+      "impact": [
+        "Risk of a California penalty had CrossPeak followed Vensure's advice."
+      ],
+      "timeline": [
+        {
+          "date": "2026-01-20",
+          "time": "",
+          "actor": "Zane Perry",
+          "role": "Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Forwards California's notice."
+        },
+        {
+          "date": "2026-01-22",
+          "time": "",
+          "actor": "Brie Dixon",
+          "role": "Business Consultant, Vensure",
+          "party": "vensure",
+          "text": "\"That will not be necessary since you have a plan with us.\""
+        },
+        {
+          "date": "2026-01-22",
+          "time": "",
+          "actor": "Bracken El-Bakri",
+          "role": "401(k) partner (PrismHR)",
+          "party": "vensure",
+          "text": "Says action is required."
+        }
+      ],
+      "asks": [
+        "None outstanding."
+      ],
+      "references": [
+        "Email thread: \"Official Notice from State of CA: Legal Deadline Missed\" (Jan 2026)."
+      ],
+      "state": "closed"
+    },
+    {
+      "id": "20",
+      "slug": "hr-legal-support-gap",
+      "title": "Promised HR legal support turned out to be generic templates",
+      "status": "Open — Vensure says it does not give legal guidance, contrary to what CrossPeak was told before signing.",
+      "statusShort": "Open — support gap stands",
+      "category": "Account Management",
+      "account": "CROSSPEAK SOLUTIONS — 45248",
+      "opened": "2026-02-25",
+      "updated": "2026-02-27",
+      "players": [
+        {
+          "id": "stella-anah",
+          "issueRole": "Senior HR Business Partner"
+        },
+        {
+          "id": "brie-dixon",
+          "issueRole": "Business Consultant"
+        }
+      ],
+      "summary": "Two days before an employee termination, CrossPeak asked for a state-specific separation agreement. Vensure sent a generic template, then a Utah sample marked \"Not Legal Advice,\" and said it does not give legal counsel. CrossPeak had been told before signing that Vensure did.",
+      "impact": [
+        "CrossPeak handled a termination without the HR legal support it was sold."
+      ],
+      "timeline": [
+        {
+          "date": "2026-02-25",
+          "time": "",
+          "actor": "Zane Perry",
+          "role": "Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Asks for a state-specific separation agreement."
+        },
+        {
+          "date": "2026-02-27",
+          "time": "",
+          "actor": "Stella Anah",
+          "role": "Senior HR Business Partner, Vensure",
+          "party": "vensure",
+          "text": "Says Vensure does not provide legal counsel."
+        },
+        {
+          "date": "2026-02-27",
+          "time": "",
+          "actor": "Zane Perry",
+          "role": "Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "\"I was told that you did. Is that not the case?\""
+        }
+      ],
+      "asks": [
+        "Confirm in writing what HR and legal support CrossPeak's contract includes."
+      ],
+      "references": [
+        "Email thread: termination agreement request (Feb 2026)."
+      ],
+      "state": "open"
+    },
+    {
+      "id": "21",
+      "slug": "exempt-salary-flag-2026",
+      "title": "Overtime-exemption warning sent with the wrong salary, three times",
+      "status": "Closed — clear explanation given on 3/12, after two requests.",
+      "statusShort": "Closed — explained 3/12",
+      "category": "Payroll",
+      "account": "CROSSPEAK SOLUTIONS — 45248",
+      "opened": "2026-03-03",
+      "updated": "2026-03-12",
+      "players": [
+        {
+          "id": "amiee-caldwell",
+          "issueRole": "Sent the warning"
+        },
+        {
+          "id": "stella-anah",
+          "issueRole": "Clarified it"
+        }
+      ],
+      "summary": "Vensure warned that a New York employee was paid below the overtime-exempt threshold. It quoted the wrong weekly figure, then a second one, then corrected the annual figure. CrossPeak asked \"What is the issue?\" on 3/9 and 3/12 before getting a clear answer.",
+      "impact": [
+        "A compliance decision delayed by Vensure's own wrong numbers."
+      ],
+      "timeline": [
+        {
+          "date": "2026-03-03",
+          "time": "",
+          "actor": "Amiee Caldwell",
+          "role": "Senior Implementation Consultant, Vensure",
+          "party": "vensure",
+          "text": "Sends the warning with the wrong figures."
+        },
+        {
+          "date": "2026-03-09",
+          "time": "",
+          "actor": "Zane Perry",
+          "role": "Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "\"What is the issue?\""
+        },
+        {
+          "date": "2026-03-12",
+          "time": "",
+          "actor": "Stella Anah",
+          "role": "Senior HR Business Partner, Vensure",
+          "party": "vensure",
+          "text": "Restates the issue correctly."
+        }
+      ],
+      "asks": [
+        "None outstanding."
+      ],
+      "references": [
+        "Email thread: \"Compliance\" (Mar 2026)."
+      ],
+      "state": "closed"
+    },
+    {
+      "id": "22",
+      "slug": "severance-entry-2026",
+      "title": "Severance couldn't be entered; it went out by paper check",
+      "status": "Closed — paid 3/13 by overnight paper check.",
+      "statusShort": "Closed — paid by paper check",
+      "category": "Payroll",
+      "account": "CROSSPEAK SOLUTIONS — 45248",
+      "opened": "2026-03-05",
+      "updated": "2026-03-13",
+      "players": [
+        {
+          "id": "brittany-taylor",
+          "issueRole": "Payroll Supervisor"
+        }
+      ],
+      "summary": "PrismHR returned an error Vensure's payroll supervisor had \"never seen\" when CrossPeak entered a departing employee's severance. Vensure keyed it itself, then ran payroll before CrossPeak said where to send the money, so it went by overnight paper check instead of direct deposit.",
+      "impact": [
+        "A slower, clumsier final payment to a departing employee."
+      ],
+      "timeline": [
+        {
+          "date": "2026-03-05",
+          "time": "",
+          "actor": "Brittany Taylor",
+          "role": "Payroll Supervisor, Vensure",
+          "party": "vensure",
+          "text": "\"I have never seen that error message before myself.\""
+        },
+        {
+          "date": "2026-03-12",
+          "time": "",
+          "actor": "Brittany Taylor",
+          "role": "Payroll Supervisor, Vensure",
+          "party": "vensure",
+          "text": "Submits payroll before CrossPeak answers; check sent by FedEx."
+        }
+      ],
+      "asks": [
+        "None outstanding."
+      ],
+      "references": [
+        "Email threads: \"CrossPeak Solutions Payroll 3/15/26\", \"Payroll Approval\" (Mar 2026)."
+      ],
+      "state": "closed"
+    },
+    {
+      "id": "23",
+      "slug": "cpa-access-2026",
+      "title": "Four weeks and four Vensure contacts to give our CPA report access",
+      "status": "Closed — access granted 4/23.",
+      "statusShort": "Closed — access 4/23",
+      "category": "Account Management",
+      "account": "CROSSPEAK SOLUTIONS — 45248",
+      "opened": "2026-03-26",
+      "updated": "2026-04-23",
+      "players": [
+        {
+          "id": "brie-dixon",
+          "issueRole": "First contact (out of office)"
+        },
+        {
+          "id": "brittany-taylor",
+          "issueRole": "Second contact"
+        },
+        {
+          "id": "cesar-merlano",
+          "issueRole": "Third contact"
+        },
+        {
+          "id": "brittany-shively",
+          "issueRole": "Granted access"
+        }
+      ],
+      "summary": "CrossPeak asked on 3/26 for reporting access for its outside CPA. The request passed between four Vensure people, the same form was sent twice, and access came on 4/23.",
+      "impact": [
+        "March bookkeeping and reporting were held up for a month."
+      ],
+      "timeline": [
+        {
+          "date": "2026-03-26",
+          "time": "",
+          "actor": "Zane Perry",
+          "role": "Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Requests CPA reporting access."
+        },
+        {
+          "date": "2026-04-08",
+          "time": "",
+          "actor": "N.C.",
+          "role": "Operations, CrossPeak",
+          "party": "crosspeak",
+          "text": "Follows up again."
+        },
+        {
+          "date": "2026-04-23",
+          "time": "",
+          "actor": "Brittany Shively",
+          "role": "AVP, Vensure",
+          "party": "vensure",
+          "text": "Access confirmed."
+        }
+      ],
+      "asks": [
+        "None outstanding."
+      ],
+      "references": [
+        "Email threads: \"Payroll Reports\", \"Questions\", \"Access for … CPA\", \"Admin Access\" (Mar–Apr 2026)."
+      ],
+      "state": "closed"
+    },
+    {
+      "id": "24",
+      "slug": "first-background-check-2026",
+      "title": "First background check: stuck as pending, consent forms missed",
+      "status": "Closed — cleared 6/1 after CrossPeak asked.",
+      "statusShort": "Closed — cleared 6/1",
+      "category": "Onboarding",
+      "account": "CROSSPEAK SOLUTIONS — 45248",
+      "opened": "2026-05-26",
+      "updated": "2026-06-01",
+      "players": [
+        {
+          "id": "lisa-mundell",
+          "issueRole": "Screening manager"
+        },
+        {
+          "id": "brittany-taylor",
+          "issueRole": "Account contact"
+        }
+      ],
+      "summary": "Vensure's screening form required the candidate's SSN from the employer, so CrossPeak ordered the check manually. The result was clear but sat as \"pending\" until Vensure nudged the vendor after CrossPeak asked. Vensure then said manual orders need consent forms and sent them after the fact.",
+      "impact": [
+        "Federal consent paperwork handled retroactively on CrossPeak's first Vensure hire."
+      ],
+      "timeline": [
+        {
+          "date": "2026-06-01",
+          "time": "",
+          "actor": "Zane Perry",
+          "role": "Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Asks for the status."
+        },
+        {
+          "date": "2026-06-01",
+          "time": "",
+          "actor": "Lisa Mundell",
+          "role": "HR Operations Manager, Vensure",
+          "party": "vensure",
+          "text": "\"DISA completed it after I pointed out that it was still showing pending.\""
+        }
+      ],
+      "asks": [
+        "None outstanding."
+      ],
+      "references": [
+        "Email thread: \"Background check\" (May–Jun 2026)."
+      ],
+      "state": "closed"
+    },
+    {
+      "id": "25",
+      "slug": "new-position-2026",
+      "title": "New job added on the hire's first day; two compliance questions never answered",
+      "status": "Open — the position was added 6/15; the class-code and overtime questions are still unanswered.",
+      "statusShort": "Open — 2 questions unanswered",
+      "category": "Onboarding",
+      "account": "CROSSPEAK SOLUTIONS — 45248",
+      "opened": "2026-05-27",
+      "updated": "2026-06-15",
+      "players": [
+        {
+          "id": "brittany-taylor",
+          "issueRole": "Took the request"
+        }
+      ],
+      "summary": "On 5/27 CrossPeak asked Vensure to add a Customer Success Manager position, sent the form, and asked two questions: the workers' comp class code and whether the role is overtime-exempt. Nothing happened until CrossPeak followed up on 6/15, the hire's start date. The questions were never answered.",
+      "impact": [
+        "Onboarding nearly failed on day one, and the role may be misclassified."
+      ],
+      "timeline": [
+        {
+          "date": "2026-05-27",
+          "time": "",
+          "actor": "Zane Perry",
+          "role": "Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Requests the position and asks the two questions."
+        },
+        {
+          "date": "2026-05-27",
+          "time": "",
+          "actor": "Brittany Taylor",
+          "role": "Service Operations Supervisor, Vensure",
+          "party": "vensure",
+          "text": "\"I will be sure to ask on your behalf.\""
+        },
+        {
+          "date": "2026-06-15",
+          "time": "",
+          "actor": "Zane Perry",
+          "role": "Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Follows up on the start date; position added that morning."
+        }
+      ],
+      "asks": [
+        "Confirm the workers' comp class code and overtime status for the Customer Success Manager role (asked 5/27)."
+      ],
+      "references": [
+        "Email thread: \"New Position Request\" (May–Jun 2026)."
+      ],
+      "state": "open"
+    },
+    {
+      "id": "26",
+      "slug": "work-location-errors",
+      "title": "Employee locations set up wrong: payroll stopped three times",
+      "status": "Open — Vensure has not confirmed the earlier Maryland and Tennessee/Alabama tax withholding was corrected.",
+      "statusShort": "Open — back taxes unconfirmed",
+      "category": "Payroll",
+      "account": "CROSSPEAK SOLUTIONS — 45248",
+      "opened": "2026-06-12",
+      "updated": "2026-09-29",
+      "players": [
+        {
+          "id": "jose-ochoa",
+          "issueRole": "Payroll specialist"
+        },
+        {
+          "id": "brittany-taylor",
+          "issueRole": "Account manager"
+        }
+      ],
+      "summary": "Three times Vensure's location data stopped a payroll. In June a workers' comp code was tied to the wrong state. In July a new hire's Tennessee location was added two days after he started and his profile showed the wrong state. In September Vensure changed an employee's address back to his old state to get payroll to run.",
+      "impact": [
+        "Payroll stopped on processing day, and state taxes may have been withheld for the wrong states."
+      ],
+      "timeline": [
+        {
+          "date": "2026-06-12",
+          "time": "",
+          "actor": "Jose Ochoa",
+          "role": "Service Operations Specialist, Vensure",
+          "party": "vensure",
+          "text": "\"This mismatch is causing a system stop.\""
+        },
+        {
+          "date": "2026-07-22",
+          "time": "",
+          "actor": "Zane Perry",
+          "role": "Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Tennessee location added, two days after the hire's start date."
+        },
+        {
+          "date": "2026-07-28",
+          "time": "",
+          "actor": "Jose Ochoa",
+          "role": "Service Operations Specialist, Vensure",
+          "party": "vensure",
+          "text": "\"This discrepancy is preventing us from processing the payroll correctly.\""
+        },
+        {
+          "date": "2026-09-25",
+          "time": "",
+          "actor": "Brittany Taylor",
+          "role": "Service Operations Supervisor, Vensure",
+          "party": "vensure",
+          "text": "\"I did change his address back to the original to get past the error.\""
+        }
+      ],
+      "asks": [
+        "Confirm state withholding was corrected for the Maryland and Tennessee employees for every affected pay period."
+      ],
+      "references": [
+        "Email threads: \"Action Required – Payroll Calculation Issue\", \"Residence State Confirmation Required\", \"Address Update Requiring New Worksite Location\" (Jun–Sep 2026)."
+      ],
+      "state": "open"
+    },
+    {
+      "id": "27",
+      "slug": "dental-rate-lock",
+      "title": "Dental rates sold as locked through 2027; they weren't",
+      "status": "Open — Vensure gave CrossPeak a credit, but has not said how employees who overpaid will be made whole.",
+      "statusShort": "Open — employee refunds unclear",
+      "category": "Benefits / 401(k)",
+      "account": "CROSSPEAK SOLUTIONS — 45248",
+      "opened": "2026-07-06",
+      "updated": "2026-07-09",
+      "players": [
+        {
+          "id": "bethany-bizon",
+          "issueRole": "AVP of Benefits"
+        }
+      ],
+      "summary": "Vensure admitted it had told CrossPeak during enrollment that dental rates were locked through 2027, which was not true. Its fix was a monthly credit to CrossPeak. Vensure did not answer how employees who paid half the higher premium would be repaid.",
+      "impact": [
+        "CrossPeak and its employees overpaid for dental coverage."
+      ],
+      "timeline": [
+        {
+          "date": "2026-07-06",
+          "time": "",
+          "actor": "Bethany Bizon",
+          "role": "AVP of Benefits, Vensure",
+          "party": "vensure",
+          "text": "Admits the rate lock was misstated; offers a credit."
+        },
+        {
+          "date": "2026-07-08",
+          "time": "",
+          "actor": "Zane Perry",
+          "role": "Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Signs the credit addendum; asks how employees will be made whole."
+        }
+      ],
+      "asks": [
+        "Explain how employees who overpaid their share of dental premiums will be repaid (asked 7/8)."
+      ],
+      "references": [
+        "Email thread: \"Action Required: MetLife Dental Plan Premium Addendum - Admin Credit\" (Jul 2026)."
+      ],
+      "state": "open"
+    },
+    {
+      "id": "28",
+      "slug": "payroll-entry-errors-2026",
+      "title": "Pay entered wrong: one hire underpaid twice, two hires defaulted to 0 hours",
+      "status": "Closed — corrected by 8/19.",
+      "statusShort": "Closed — corrected 8/19",
+      "category": "Payroll",
+      "account": "CROSSPEAK SOLUTIONS — 45248",
+      "opened": "2026-06-15",
+      "updated": "2026-08-19",
+      "players": [
+        {
+          "id": "brittany-taylor",
+          "issueRole": "Entered the pay data"
+        }
+      ],
+      "summary": "Vensure entered a new hire's salary wrong, underpaying him on two paychecks until he noticed. Separately, two salaried hires defaulted to 0 hours on every payroll from June to August; CrossPeak fixed them by hand each time.",
+      "impact": [
+        "An employee was short-paid for a month, and every payroll for two months needed manual repair."
+      ],
+      "timeline": [
+        {
+          "date": "2026-08-11",
+          "time": "",
+          "actor": "N.C.",
+          "role": "Operations, CrossPeak",
+          "party": "crosspeak",
+          "text": "\"I have been manually updating this since they were hired back in June.\""
+        },
+        {
+          "date": "2026-08-14",
+          "time": "",
+          "actor": "Brittany Taylor",
+          "role": "Service Operations Supervisor, Vensure",
+          "party": "vensure",
+          "text": "\"It was my oversight and I entered his annual incorrectly.\""
+        }
+      ],
+      "asks": [
+        "None outstanding."
+      ],
+      "references": [
+        "Email threads: \"CrossPeak Solutions - Payroll\", \"Hunter's Payroll Correction\" (Aug 2026)."
+      ],
+      "state": "closed"
+    },
+    {
+      "id": "29",
+      "slug": "tax-call-conduct",
+      "title": "Vensure apologized in writing for staff conduct on a tax call",
+      "status": "Closed — written apology 6/10.",
+      "statusShort": "Closed — apology given",
+      "category": "Account Management",
+      "account": "CROSSPEAK SOLUTIONS — 45248",
+      "opened": "2026-06-10",
+      "updated": "2026-06-11",
+      "players": [
+        {
+          "id": "brittany-shively",
+          "issueRole": "Sent the apology"
+        }
+      ],
+      "summary": "During the state tax escalation (#03), a Vensure staff member's tone on a call was bad enough that Vensure's AVP sent a written apology and said she was addressing it internally.",
+      "impact": [
+        "Damaged the working relationship during an active escalation."
+      ],
+      "timeline": [
+        {
+          "date": "2026-06-10",
+          "time": "",
+          "actor": "Brittany Shively",
+          "role": "AVP Service Operations, Vensure",
+          "party": "vensure",
+          "text": "\"I want to sincerely apologize for the tone of the conversation.\""
+        }
+      ],
+      "asks": [
+        "None outstanding."
+      ],
+      "references": [
+        "Email thread: \"Follow up to tax call\" (Jun 2026)."
+      ],
+      "state": "closed"
+    },
+    {
+      "id": "30",
+      "slug": "insecure-data-handling",
+      "title": "Passwords and employee personal data sent by plain email",
+      "status": "Open — Vensure still sends personal data by plain email and will not hold banking changes for verification.",
+      "statusShort": "Open — no secure process",
+      "category": "Security",
+      "account": "CROSSPEAK SOLUTIONS — 45248",
+      "opened": "2026-09-11",
+      "updated": "2026-12-03",
+      "players": [
+        {
+          "id": "brittany-taylor",
+          "issueRole": "Sent the data"
+        },
+        {
+          "id": "brittany-shively",
+          "issueRole": "AVP Service Operations"
+        },
+        {
+          "id": "misty-ramsey",
+          "issueRole": "Asked for a password by email"
+        }
+      ],
+      "summary": "Vensure emailed portal passwords in plain text, including to a personal address and to CrossPeak's broker. A senior Vensure tax executive asked for a state portal password by email. Vensure sent employees' birth dates and home addresses by plain email as recently as 12/3. After a CrossPeak account takeover in October, Vensure refused to hold banking changes for phone verification and found an extra admin login CrossPeak did not know about.",
+      "impact": [
+        "Employee personal data and admin access exposed, during an active account-takeover incident."
+      ],
+      "timeline": [
+        {
+          "date": "2026-09-11",
+          "time": "",
+          "actor": "Vensure",
+          "role": "Service Operations",
+          "party": "vensure",
+          "text": "Emails new portal passwords in plain text, one to a personal address."
+        },
+        {
+          "date": "2026-09-15",
+          "time": "",
+          "actor": "Misty Ramsey",
+          "role": "SVP Payroll Tax, Vensure",
+          "party": "vensure",
+          "text": "Asks for a state portal password by email."
+        },
+        {
+          "date": "2026-10-09",
+          "time": "",
+          "actor": "Brittany Taylor",
+          "role": "Service Operations Supervisor, Vensure",
+          "party": "vensure",
+          "text": "\"Unfortunately, we cannot do this as employees are all authorized to call.\""
+        },
+        {
+          "date": "2026-12-03",
+          "time": "",
+          "actor": "Brittany Taylor",
+          "role": "Service Operations Supervisor, Vensure",
+          "party": "vensure",
+          "text": "Emails a new hire's birth date and home address in plain text."
+        }
+      ],
+      "asks": [
+        "Send passwords and employee personal data only through secure channels.",
+        "Hold direct-deposit and banking changes for CrossPeak verification.",
+        "Remove every CrossPeak admin login not on a company email address, and confirm in writing."
+      ],
+      "references": [
+        "Email threads (Sep–Dec 2026). No credentials or personal data are reproduced here."
+      ],
+      "state": "open"
+    },
+    {
+      "id": "31",
+      "slug": "owner-1099-flag",
+      "title": "Year-end review listed an owner as a 1099 contractor",
+      "status": "Closed — CrossPeak's CPA confirmed on 12/10 that no owner gets a 1099. Vensure never explained the coding.",
+      "statusShort": "Closed — stopped by our CPA",
+      "category": "State Tax & Registration",
+      "account": "CROSSPEAK SOLUTIONS — 45248",
+      "opened": "2026-12-04",
+      "updated": "2026-12-10",
+      "players": [
+        {
+          "id": "cristian-echavarria",
+          "issueRole": "Year-end support"
+        }
+      ],
+      "summary": "Vensure's year-end review listed one of CrossPeak's three owners as a 1099 contractor and asked whether to file. After CrossPeak said he is an owner, Vensure asked again. CrossPeak brought in its CPA to stop the filing.",
+      "impact": [
+        "Outside CPA time to prevent a wrong tax filing."
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-04",
+          "time": "",
+          "actor": "Vensure Client Support",
+          "role": "Year-end review",
+          "party": "vensure",
+          "text": "Lists an owner as a 1099 contractor; reply due 1/4/2027."
+        },
+        {
+          "date": "2026-12-08",
+          "time": "",
+          "actor": "Cristian Echavarria",
+          "role": "Senior Client Support Specialist, Vensure",
+          "party": "vensure",
+          "text": "\"Would you like Vensure to file the 1099's for this contractor?\""
+        },
+        {
+          "date": "2026-12-10",
+          "time": "",
+          "actor": "Zane Perry",
+          "role": "Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "CrossPeak's CPA confirms no owner should get a 1099."
+        }
+      ],
+      "asks": [
+        "Explain why one owner was coded differently from the other two."
+      ],
+      "references": [
+        "Email thread: \"Action Required: Year-End 1099 Review\" (Dec 2026)."
+      ],
+      "state": "closed"
+    },
+    {
+      "id": "32",
+      "slug": "prismhr-integration-questions",
+      "title": "Four integration questions, none answered",
+      "status": "Open — Vensure has not said whether CrossPeak can use the PrismHR API.",
+      "statusShort": "Open — API access unanswered",
+      "category": "Account Management",
+      "account": "CROSSPEAK SOLUTIONS — 45248",
+      "opened": "2026-11-02",
+      "updated": "2026-11-05",
+      "players": [
+        {
+          "id": "brittany-taylor",
+          "issueRole": "Account manager"
+        }
+      ],
+      "summary": "CrossPeak asked four specific questions about connecting its HR portal to PrismHR, including whether it can use the API and at what cost. Vensure apologized for a four-day wait and answered none of them directly.",
+      "impact": [
+        "CrossPeak's HR system plans are blocked."
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-02",
+          "time": "",
+          "actor": "Zane Perry",
+          "role": "Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Asks four questions about PrismHR integration."
+        },
+        {
+          "date": "2026-11-05",
+          "time": "",
+          "actor": "Brittany Taylor",
+          "role": "Service Operations Supervisor, Vensure",
+          "party": "vensure",
+          "text": "\"My apologies on the 4-day turnaround on this.\" Questions not answered."
+        }
+      ],
+      "asks": [
+        "Answer whether CrossPeak can use the PrismHR API for its account, how to request it, and the cost (asked 11/2)."
+      ],
+      "references": [
+        "Email thread: \"CrossPeak: employee address updates from our HR portal into PrismHR\" (Nov 2026)."
+      ],
+      "state": "open"
     }
   ]
 }

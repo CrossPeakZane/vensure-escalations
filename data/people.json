@@ -260,6 +260,48 @@
       "company": "vensure",
       "photo": null,
       "linkedin": null
+    },
+    "lisa-mundell": {
+      "name": "Lisa Mundell",
+      "title": "HR Operations Manager, Employee Screening",
+      "company": "vensure",
+      "photo": null,
+      "linkedin": null
+    },
+    "cesar-merlano": {
+      "name": "Cesar Merlano",
+      "title": "Client Relations Associate",
+      "company": "vensure",
+      "photo": null,
+      "linkedin": null
+    },
+    "arron-drye": {
+      "name": "Arron Drye",
+      "title": "Regional Vice President",
+      "company": "vensure",
+      "photo": null,
+      "linkedin": null
+    },
+    "cristian-echavarria": {
+      "name": "Cristian Echavarria",
+      "title": "Senior Client Support Specialist",
+      "company": "vensure",
+      "photo": null,
+      "linkedin": null
+    },
+    "bethany-bizon": {
+      "name": "Bethany Bizon",
+      "title": "Associate Vice President of Benefits",
+      "company": "vensure",
+      "photo": null,
+      "linkedin": null
+    },
+    "jireh-simancas": {
+      "name": "Jireh Simancas",
+      "title": "Service Operations Supervisor",
+      "company": "vensure",
+      "photo": null,
+      "linkedin": null
     }
   }
 }

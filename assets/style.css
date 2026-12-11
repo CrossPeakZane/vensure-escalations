@@ -508,3 +508,7 @@ ul.refs li .svg-ico{position:absolute;left:0;top:3px;color:var(--cps-gray)}
 .rc-who{font-weight:700;color:var(--cps-ink)}
 .rc-quote{font-style:italic;color:var(--cps-ink);font-size:1rem}
 .rc-conclusion{margin:0;font-weight:700;color:#7A1111;font-size:1.05rem}
+
+/* Full status text on the detail page (the pill carries the short label) */
+.pill{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.detail-status{margin:16px 0 0;padding:14px 18px;border-left:4px solid #F4C57A;background:#FFF9F0;border-radius:8px;font-size:1rem;line-height:1.6;color:#3a2a10;max-width:860px}

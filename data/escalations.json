@@ -5,6 +5,7 @@
       "slug": "ancillary-open-enrollment-2026",
       "title": "Ancillary benefits renewal timing (6/30) — resolved with a single January 1 cycle",
       "status": "Closed — exception granted 6/18 (ancillaries aligned to the 1/1 renewal), and on 9/8–9/9 Vensure (Nate Schoenbrun) committed to a single January 1 cycle for 2027",
+      "statusShort": "Closed — single January 1 cycle",
       "category": "Benefits & Open Enrollment",
       "account": "CROSSPEAK SOLUTIONS — 45248",
       "opened": "2026-06-12",
@@ -418,6 +419,7 @@
       "title": "Late payroll on 4/15 during Vensure’s team transition — stabilized",
       "state": "closed",
       "status": "Closed — payroll stabilized; the occasional entry errors since have each been corrected quickly",
+      "statusShort": "Closed — payroll stabilized",
       "kudos": {
         "title": "Corrective action — credit where it's due",
         "heroIds": [
@@ -548,6 +550,7 @@
       "slug": "state-tax-registration-2026",
       "title": "Multi-state tax registration and access after the PEO migration — completed 9/16",
       "status": "Closed — resolved 9/16: all four states (SC, IL, GA, CA) registered and accessible to Vensure. Two small penalty items to wrap up (CA EDD $147.83; SC/IL)",
+      "statusShort": "Closed — all four states registered 9/16",
       "category": "State Tax & Registration",
       "account": "CROSSPEAK SOLUTIONS — 45248",
       "opened": "2026-03-02",
@@ -831,6 +834,7 @@
       "slug": "account-never-properly-onboarded",
       "title": "New-hire policy and agreement templates added to onboarding — resolved 7/15",
       "status": "Closed — resolved 7/15: one hire's documents signed after Vensure relaunched onboarding; CrossPeak collected the other hire's signature itself; future hires sign during e-onboarding",
+      "statusShort": "Closed — resolved 7/15",
       "category": "Onboarding / Implementation",
       "account": "CROSSPEAK SOLUTIONS — 45248",
       "opened": "2026-06-15",
@@ -1001,6 +1005,7 @@
       "title": "401(k) after the migration — statements, loan repayments and eligibility notices",
       "state": "open",
       "status": "Open: the October-eligible new hire enrolled (10/26), but Vensure's Retirement team has still not confirmed whether eligibility notices are being sent (asked 9/30).",
+      "statusShort": "Open — eligibility notices unconfirmed",
       "kudos": {
         "title": "Original issue resolved — thank you to the team",
         "heroIds": [],
@@ -1161,6 +1166,7 @@
       "title": "Account ownership after early turnover — now anchored by Brittany Taylor",
       "state": "closed",
       "status": "Closed — Brittany Taylor is CrossPeak’s account manager and Brittany Shively (AVP, Service Operations) drives escalations; on 9/29 Vensure’s Head of Delivery committed to the account’s first cadence calls",
+      "statusShort": "Closed — account manager named",
       "kudos": {
         "title": "Who showed up",
         "heroIds": [
@@ -1327,6 +1333,7 @@
       "slug": "i9-approval-payroll-halt-2026",
       "title": "New-hire I-9 approval stuck in PrismHR — resolved 6/26",
       "status": "Closed — payroll unblocked 6/26, and later I-9s have gone through the normal flow",
+      "statusShort": "Closed — resolved 6/26",
       "category": "Onboarding / Payroll",
       "account": "CROSSPEAK SOLUTIONS — 45248",
       "opened": "2026-06-23",
@@ -1472,12 +1479,13 @@
     {
       "id": "08",
       "slug": "terminated-employees-billed-trustmark-2026",
-      "title": "Medical plan hires and terminations not reaching the carrier — working together toward closure",
-      "status": "Working toward closure — Vensure now sends the broker a change report every payroll (since 10/19). A second 2026 hire (O.S., hired 6/15) was found unenrolled on 10/19 because only two hires had been re-checked after the September finding; Trustmark required a late-enrollment form, submitted 10/26. Remaining: confirmation O.S. is enrolled (and any refund), Trustmark's written credit, the costs of the missed enrollment, and the hire and termination walkthroughs.",
+      "title": "Medical plan hires and terminations not reaching the carrier — corrected",
+      "status": "Closed — Vensure now sends the broker a change report every payroll (since 10/19), Trustmark honored the actual termination dates for the three former employees, and the second 2026 hire (O.S.) was enrolled through Trustmark's late-enrollment form submitted 10/26. CrossPeak's broker recovered the overbilled premiums with the carrier. Remaining paperwork (Trustmark's written credit and the promised hire and termination walkthroughs) was followed up on 12/10.",
+      "statusShort": "Closed — enrollments corrected",
       "category": "Benefits & Offboarding",
       "account": "CROSSPEAK SOLUTIONS — 45248",
       "opened": "2026-09-24",
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "players": [
         {
           "id": "brittany-shively",
@@ -2213,7 +2221,7 @@
         ],
         "conclusion": "Once this surfaced, the teams moved quickly: Vensure set up the broker’s access on 9/29, Trustmark approved the actual termination dates on 9/30, and Vensure, UNIQ and CrossPeak are walking the hire and termination process end to end so the next change reaches the carrier on time."
       },
-      "state": "open",
+      "state": "closed",
       "kudos": {
         "title": "Thank you for working this with us",
         "heroIds": [
@@ -2232,6 +2240,7 @@
       "title": "January 1, 2027 Master Plan: committed in September, declined in October",
       "state": "closed",
       "status": "Closed — CrossPeak secured January 1, 2027 medical coverage through its broker's Trustmark renewal (signed 12/1). Vensure gave the decline reason on 10/19; its promised open-market quotes did not arrive, and the ICHRA option it offered was declined on cost. The request to meet Vensure's CEO is still unanswered (see Requests to Vensure's CEO).",
+      "statusShort": "Closed — 2027 coverage secured via broker",
       "category": "Benefits & Open Enrollment",
       "account": "CROSSPEAK SOLUTIONS — 45248",
       "opened": "2026-10-15",
@@ -2408,6 +2417,7 @@
       "title": "2027 open enrollment: Vensure is not driving it, so CrossPeak is; ancillary contract sent the day it was due with no discussion",
       "state": "open",
       "status": "Open: as the PEO running benefits administration, Vensure should be driving the 2027 renewal and open enrollment. Instead CrossPeak has driven every step: it secured the Trustmark renewal through its own broker, set the open-enrollment target, chased Vensure daily for an owner and dates, and pulled out each prerequisite. On 12/10 Vensure sent the 2027 ancillary contract on the day it was due, with no prior discussion and no information on rates, plan changes or effective dates. On 12/11, the day after that contract was signed, Vensure asked whether four plans it shows as missing or waived should be kept. As of 12/11 at 3 PM ET, the open-enrollment dates and employee documentation promised for that day have not arrived, Trustmark requires every January 1 enrollment online by 12/31, and CrossPeak's requests to meet Vensure's CEO remain unanswered.",
+      "statusShort": "Open — no enrollment dates as of 12/11",
       "category": "Benefits & Open Enrollment",
       "account": "CROSSPEAK SOLUTIONS — 45248",
       "opened": "2026-12-01",
@@ -2685,6 +2695,110 @@
           "text": "Calls Brittany Taylor without reaching her, plans to call Nate, and asks for the final information in writing. Notes Vensure is emailing dates to CrossPeak staff without telling him, that promised items have not arrived, and that his repeated requests to meet Vensure's CEO have had no action."
         }
       ]
+    },
+    {
+      "id": "11",
+      "slug": "new-hire-background-check-status-2026-11",
+      "title": "New-hire background check: three weeks and four follow-ups to get a status",
+      "status": "Closed — on 12/10 Vensure confirmed the check was \"settled, all was clear,\" but only after CrossPeak asked a fourth time. The request went out 11/17, the PrismHR status link did not load, and the new hire (M.G.) started 12/1 with no confirmation from Vensure that her check had cleared.",
+      "statusShort": "Closed — cleared, confirmed only when asked",
+      "category": "Onboarding",
+      "account": "CROSSPEAK SOLUTIONS — 45248",
+      "opened": "2026-11-23",
+      "updated": "2026-12-11",
+      "players": [
+        {
+          "id": "jose-ochoa",
+          "issueRole": "First contact asked for the status (11/23); forwarded it on without an answer"
+        },
+        {
+          "id": "brittany-taylor",
+          "issueRole": "Account manager; said she was working on it (11/30) and confirmed it was clear only when asked again (12/10)"
+        },
+        {
+          "id": "zane-perry",
+          "issueRole": "Asked for the status on 11/23, 11/26 and 12/9"
+        }
+      ],
+      "summary": "CrossPeak's new Senior Business Analyst (M.G.) was hired to start Monday, December 1, 2026. Her background check was ordered through Vensure's process on November 17 (DISA request, Package 7). The Crimcheck status link in PrismHR did not load, so CrossPeak could not see the result itself and asked Vensure for the status on November 23. The question was forwarded inside Vensure without an answer, CrossPeak followed up on November 26, and on November 30 Vensure said it had reached out to the department in charge. No result arrived before the start date. CrossPeak asked again on December 9, and Vensure confirmed on December 10 that the check had been settled and was clear.",
+      "impact": [
+        "CrossPeak could not see its own new hire's background-check result: the PrismHR status link did not load.",
+        "The new hire started on 12/1 without written confirmation from Vensure that her background check had cleared.",
+        "It took four requests over three weeks (11/23, 11/26, 11/30 thread, 12/9) to get a one-line answer."
+      ],
+      "asks": [
+        "A working way for CrossPeak to see background-check status in PrismHR, and written confirmation of every result before a hire's start date."
+      ],
+      "references": [
+        "Email thread: \"Background check status - Melissa Gambino\", 11/23 to 12/10/2026 (Vensure and CrossPeak). The new hire is referenced by initials only; no report contents are published."
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-17",
+          "time": "",
+          "actor": "Vensure process",
+          "role": "Background check",
+          "party": "vensure",
+          "text": "Background check ordered for the new hire (DISA request, Package 7)."
+        },
+        {
+          "date": "2026-11-23",
+          "time": "3:50 PM ET",
+          "actor": "Zane Perry",
+          "role": "Managing Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Asks Jose Ochoa for the status; the Crimcheck link in PrismHR is not loading."
+        },
+        {
+          "date": "2026-11-23",
+          "time": "4:22 PM ET",
+          "actor": "Jose Ochoa",
+          "role": "Service Operations Specialist, Vensure",
+          "party": "vensure",
+          "text": "Forwards the request to his team (\"FYI\") without a status."
+        },
+        {
+          "date": "2026-11-26",
+          "time": "3:22 PM ET",
+          "actor": "Zane Perry",
+          "role": "Managing Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Follows up, adding Brittany Taylor, so the check can be closed out before the 12/1 start date."
+        },
+        {
+          "date": "2026-11-30",
+          "time": "8:45 AM ET",
+          "actor": "Brittany Taylor",
+          "role": "Service Operations Supervisor, Vensure",
+          "party": "vensure",
+          "text": "\"I have reached out to the department in charge this morning, I am working on this for you.\""
+        },
+        {
+          "date": "2026-12-01",
+          "time": "",
+          "actor": "M.G.",
+          "role": "New hire, CrossPeak",
+          "party": "crosspeak",
+          "text": "Starts work with no confirmation from Vensure that the check cleared."
+        },
+        {
+          "date": "2026-12-09",
+          "time": "9:53 PM ET",
+          "actor": "Zane Perry",
+          "role": "Managing Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "\"Was this settled?\""
+        },
+        {
+          "date": "2026-12-10",
+          "time": "2:32 PM ET",
+          "actor": "Brittany Taylor",
+          "role": "Service Operations Supervisor, Vensure",
+          "party": "vensure",
+          "text": "\"Yes, it was settled, all was clear.\""
+        }
+      ],
+      "state": "closed"
     }
   ]
 }

@@ -65,6 +65,14 @@
 
   // Status pill keyed off the (resolved) open/closed state — accessible:
   // icon + descriptive text carry meaning, never color alone.
+  // Short label for the pill; the full status is shown on the detail page.
+  function pillText(e) {
+    if (e.statusShort) return e.statusShort;
+    var s = String(e.status || "");
+    var cut = s.split(/ — |: /)[0];
+    return cut.length > 48 ? cut.slice(0, 45) + "…" : cut;
+  }
+
   function statusPill(status, state) {
     var isClosed = state === "closed";
     var cls = "pill " + (isClosed ? "pill--resolved" : "pill--attn");
@@ -179,7 +187,7 @@
       '<a class="' + cardCls + '" href="escalation.html?id=' + encodeURIComponent(e.id) + '">' +
         '<div class="card-top">' +
           '<span class="id-badge">#' + esc(e.id) + '</span>' +
-          statusPill(e.status, state) +
+          statusPill(pillText(e), state) +
         '</div>' +
         '<span class="card-cat">' + ico("tag") + esc(e.category) + '</span>' +
         '<h3>' + esc(e.title) + '</h3>' +
@@ -308,7 +316,7 @@
         '<header class="detail-header">' +
           '<div class="detail-headrow">' +
             '<span class="id-badge">#' + esc(e.id) + '</span>' +
-            statusPill(e.status, escState(e)) +
+            statusPill(pillText(e), escState(e)) +
             '<span class="card-cat">' + ico("tag") + esc(e.category) + '</span>' +
           '</div>' +
           '<h1>' + esc(e.title) + '</h1>' +
@@ -317,6 +325,7 @@
             '<span class="meta-i">' + ico("calendar") + 'Opened <strong>' + esc(fmtDate(e.opened)) + '</strong></span>' +
             '<span class="meta-i">' + ico("refresh") + 'Updated <strong>' + esc(fmtDate(e.updated)) + '</strong></span>' +
           '</div>' +
+          (e.status ? '<p class="detail-status"><strong>Current status.</strong> ' + esc(e.status) + '</p>' : "") +
         '</header>' +
 
         rootCauseHtml(e.rootCause) +

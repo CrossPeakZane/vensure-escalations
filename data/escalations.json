@@ -2407,11 +2407,11 @@
       "slug": "2027-open-enrollment-not-driven-by-vensure",
       "title": "2027 open enrollment: Vensure is not driving it, so CrossPeak is; ancillary contract sent the day it was due with no discussion",
       "state": "open",
-      "status": "Open: as the PEO running benefits administration, Vensure should be driving the 2027 renewal and open enrollment. Instead CrossPeak has driven every step: it secured the Trustmark renewal through its own broker, set the open-enrollment target, chased Vensure daily for an owner and dates, and pulled out each prerequisite. On 12/10 Vensure sent the 2027 ancillary contract on the day it was due, with no prior discussion and no information on rates, plan changes or effective dates. As of 12/10 no open-enrollment dates are confirmed, Trustmark requires every January 1 enrollment online by 12/31, and CrossPeak has asked to meet Vensure's CEO about how this has been handled.",
+      "status": "Open: as the PEO running benefits administration, Vensure should be driving the 2027 renewal and open enrollment. Instead CrossPeak has driven every step: it secured the Trustmark renewal through its own broker, set the open-enrollment target, chased Vensure daily for an owner and dates, and pulled out each prerequisite. On 12/10 Vensure sent the 2027 ancillary contract on the day it was due, with no prior discussion and no information on rates, plan changes or effective dates. On 12/11, the day after that contract was signed, Vensure asked whether four plans it shows as missing or waived should be kept. As of 12/11 at 3 PM ET, the open-enrollment dates and employee documentation promised for that day have not arrived, Trustmark requires every January 1 enrollment online by 12/31, and CrossPeak's requests to meet Vensure's CEO remain unanswered.",
       "category": "Benefits & Open Enrollment",
       "account": "CROSSPEAK SOLUTIONS — 45248",
       "opened": "2026-12-01",
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "players": [
         {
           "id": "brittany-shively",
@@ -2440,7 +2440,8 @@
         "The 2027 ancillary contract had to be signed under a same-day deadline with no prior discussion and no information on rates, plan changes or effective dates, though CrossPeak had asked for exactly that on 12/9.",
         "The Dec 7 to 11 open-enrollment target was missed. Under Trustmark's rules, changes after 12/9 miss the January invoice and every January 1 enrollment must be completed by 12/31.",
         "Vensure answered 'not yet assigned' on 12/7 and twice on 12/8 when asked who owned the renewal.",
-        "Prerequisites surfaced one at a time on 12/8, four days after the executed documents arrived, and only after CrossPeak asked."
+        "Prerequisites surfaced one at a time on 12/8, four days after the executed documents arrived, and only after CrossPeak asked.",
+        "On 12/11 Vensure still had the plan list wrong (four ancillary plans shown missing or waived) after the contract was signed, and CrossPeak learned Vensure was emailing dates to its staff without telling its Managing Partner."
       ],
       "asks": [
         "A meeting with Vensure's CEO about how the 2027 renewal and open enrollment have been handled, and the year's other open issues (asked 12/10; see Requests to meet Vensure's CEO).",
@@ -2449,11 +2450,12 @@
         "Both plans and the 50% employer contribution configured, with payroll deductions confirmed.",
         "Coverage effective 1/1 for the 12/1 new hire (M.G.).",
         "A written summary of the signed 2027 ancillary renewal: rates, plan changes and effective dates.",
-        "The cost of offering HSA and FSA options, and whether employers typically match FSA contributions (asked 12/10)."
+        "Correct the Benefit Election Contract so all four ancillary plans (Chubb Voluntary Permanent Life, LegalShield, Telemedicine, Telemedicine + Vital Scan) are offered employee-paid (confirmed 12/11).",
+        "Send the final open-enrollment dates, employee documentation and answers to the employees' questions in writing, to Zane Perry first, before anything goes to CrossPeak staff."
       ],
       "references": [
-        "Email thread: \"Renewal Information for tomorrow\", 11/9 to 12/10/2026 (Vensure, CrossPeak and UNIQ).",
-        "Email: \"BEC Signature Needed Today\", Nate Schoenbrun to Zane Perry, 12/10/2026."
+        "Email: \"BEC Signature Needed Today\", Nate Schoenbrun to Zane Perry, 12/10/2026.",
+        "Email thread: \"Renewal Information for tomorrow\", 11/9 to 12/11/2026 (Vensure, CrossPeak and UNIQ)."
       ],
       "timeline": [
         {
@@ -2617,6 +2619,70 @@
           "role": "Managing Partner, CrossPeak",
           "party": "crosspeak",
           "text": "Signs the contract, then asks what HSA and FSA options would cost."
+        },
+        {
+          "date": "2026-12-10",
+          "time": "12:46 PM ET",
+          "actor": "Nate Schoenbrun",
+          "role": "Growth Business Consultant, Vensure",
+          "party": "vensure",
+          "text": "Answers the HSA/FSA cost question (no added cost; both already available). Does not respond to the request to meet Vensure's CEO."
+        },
+        {
+          "date": "2026-12-10",
+          "time": "1:05 PM ET",
+          "actor": "Zane Perry",
+          "role": "Managing Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Asks Vensure to get all documentation to the team and to join the 3:30 PM employee call to review the ancillary benefits."
+        },
+        {
+          "date": "2026-12-10",
+          "time": "2:49 PM ET",
+          "actor": "Nate Schoenbrun",
+          "role": "Growth Business Consultant, Vensure",
+          "party": "vensure",
+          "text": "Says he can attend only the first 30 minutes of the 3:30 PM employee call."
+        },
+        {
+          "date": "2026-12-11",
+          "time": "10:07 AM ET",
+          "actor": "Brittany Taylor",
+          "role": "Service Operations Supervisor, Vensure",
+          "party": "vensure",
+          "text": "Asks whether CrossPeak wants to keep four plans for 1/1 (Chubb Voluntary Permanent Life, LegalShield, Telemedicine, Telemedicine + Vital Scan) because Vensure's Benefit Election Contract shows them missing or waived, the day after the contract was signed under a same-day deadline."
+        },
+        {
+          "date": "2026-12-11",
+          "time": "2:04 PM ET",
+          "actor": "Zane Perry",
+          "role": "Managing Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Confirms all four should be offered as employee-paid."
+        },
+        {
+          "date": "2026-12-11",
+          "time": "2:11 PM ET",
+          "actor": "Zane Perry",
+          "role": "Managing Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Asks how to answer his employees' questions, and for the open-enrollment dates and employee documentation Nate said would come that day."
+        },
+        {
+          "date": "2026-12-11",
+          "time": "2:18 PM ET",
+          "actor": "Brittany Taylor",
+          "role": "Service Operations Supervisor, Vensure",
+          "party": "vensure",
+          "text": "'Let me connect with Nate on this and follow up.' No dates or documents."
+        },
+        {
+          "date": "2026-12-11",
+          "time": "3:04 PM ET",
+          "actor": "Zane Perry",
+          "role": "Managing Partner, CrossPeak",
+          "party": "crosspeak",
+          "text": "Calls Brittany Taylor without reaching her, plans to call Nate, and asks for the final information in writing. Notes Vensure is emailing dates to CrossPeak staff without telling him, that promised items have not arrived, and that his repeated requests to meet Vensure's CEO have had no action."
         }
       ]
     }
